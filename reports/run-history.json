@@ -1,0 +1,14 @@
+[
+  {
+    "run_id": "20261217T231047Z-046a2114",
+    "started_at": "2026-12-17T23:10:47Z",
+    "completed_at": "2026-12-17T23:12:22Z",
+    "status": "success",
+    "document_count": 120,
+    "new_documents": 120,
+    "changed_documents": 0,
+    "full_text_documents": 120,
+    "corpus_sha256": "0a6bf957df03539eaaf4dd42c9410a407796a3cc71de064f08240c0b2d05849e",
+    "warning_count": 0
+  }
+]
