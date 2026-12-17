@@ -12,7 +12,8 @@
     "candidate_count": 119,
     "api_source": "https://www.federalregister.gov/api/v1",
     "first_collection_at": "2026-12-17T22:08:14Z",
-    "last_collection_at": "2026-12-17T22:09:33Z"
+    "last_collection_at": "2026-12-17T22:09:33Z",
+    "scope": "Initial local collection; frozen evaluation corpus remains 90 documents"
   },
   "verification": {
     "unit_tests_passed": 24,
@@ -80,6 +81,52 @@
       "scored_results": 2187,
       "max_score_delta": 0,
       "identical_ids_and_order": true
+    },
+    "remote_ci": {
+      "status": "success",
+      "run_id": 50180303787,
+      "url": "https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180303787",
+      "head_sha": "88c4bf2f1cabded8deb38d0db7767f59d26a85a6",
+      "unit_tests_passed": 24
+    },
+    "remote_refresh_and_deploy": {
+      "status": "success",
+      "event": "workflow_dispatch",
+      "run_id": 50180349321,
+      "url": "https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180349321",
+      "head_sha": "88c4bf2f1cabded8deb38d0db7767f59d26a85a6",
+      "completed_at": "2026-12-17T23:13:04Z"
+    },
+    "approved_upload": {
+      "paths": 43,
+      "missing": 0,
+      "extra": 0,
+      "mismatched": 0,
+      "approved_local_commit": "61990c05c316d03ff4cbf3d275a9f0e5a042b8b3",
+      "published_source_commit": "88c4bf2f1cabded8deb38d0db7767f59d26a85a6",
+      "matching_tree_sha": "29b4fe92f7cfca276c80ae8aae97951f446c2997"
+    },
+    "public_site_check": {
+      "status": "passed",
+      "url": "https://drwilliams1.github.io/federal-policy-evidence-assistant/",
+      "checked_at": "2026-12-17T23:15:09+00:00",
+      "method": "CUA Chrome live public page plus HTTP status metadata",
+      "document_count": 120,
+      "query": "deepfake forensic evidence",
+      "matched_documents": 63,
+      "top_source_document": "2026-25733",
+      "observed_views": [
+        "Evidence desk",
+        "Retrieval Evaluation",
+        "Collection & runs"
+      ],
+      "frozen_evaluation_scope": {
+        "documents": 90,
+        "queries": 25
+      },
+      "recorded_cloud_collection_runs": 1,
+      "application_console_errors": [],
+      "note": "Browser-extension messages excluded; responsive layout was previously checked at 390px before publication."
     }
   },
   "evaluation": {
@@ -125,13 +172,21 @@
   },
   "publication": {
     "repository": "DrWilliams1/federal-policy-evidence-assistant",
-    "visibility": "public (proposed)",
-    "repository_created": false,
-    "github_pages_published": false,
-    "daily_schedule_active": false,
+    "repository_url": "https://github.com/DrWilliams1/federal-policy-evidence-assistant",
+    "site_url": "https://drwilliams1.github.io/federal-policy-evidence-assistant/",
+    "visibility": "public",
+    "repository_created": true,
+    "github_pages_published": true,
+    "daily_schedule_active": true,
+    "workflow_state": "active",
     "configured_daily_schedule_utc": "14:17",
-    "status": "Awaiting explicit publication approval after automatic approval review rejected repository creation",
-    "requested_approval": "Create this public repository, publish its GitHub Pages dashboard, and enable the daily refresh"
+    "cron": "17 14 * * *",
+    "schedule_eastern": "09:17 EST / 10:17 EDT",
+    "manual_refresh_runs_verified_successful": 1,
+    "scheduled_runs_observed": 0,
+    "status": "Published and first manual refresh/deployment verified; daily cron enabled",
+    "approval": "User approved the redesigned dashboard and publication; then instructed Take control",
+    "temporary_setup_workflow_removed": true
   },
   "cost": {
     "paid_model_api_calls": 0,
@@ -141,8 +196,26 @@
   "dashboard_revision": {
     "design": "Editorial policy evidence desk",
     "revised_at": "2026-12-17T22:36:22+00:00",
-    "publication_state": "User design review before approval",
+    "publication_state": "Approved by user and publicly deployed",
     "source_corpus_changed": false,
     "benchmark_changed": false
+  },
+  "updated_at": "2026-12-17T23:15:09+00:00",
+  "remote_collection": {
+    "document_count": 120,
+    "last_success_at": "2026-12-17T23:12:22Z",
+    "built_at": "2026-12-17T23:12:22Z",
+    "run_id": "20261217T231047Z-046a2114",
+    "window_start": "2025-12-17",
+    "as_of": "2026-12-17",
+    "lookback_days": 365,
+    "candidate_count": 128,
+    "api_requests": 123,
+    "content_coverage": {
+      "full_text_documents": 120,
+      "metadata_only_documents": 0,
+      "truncated_documents": 49
+    },
+    "corpus_sha256": "0a6bf957df03539eaaf4dd42c9410a407796a3cc71de064f08240c0b2d05849e"
   }
 }
