@@ -1,0 +1,18 @@
+{
+  "data/seed/documents.json": {
+    "bytes": 10795420,
+    "sha256": "58599b24514895acffb564aae01602e59c9ffaad22a346770fb6582237864775"
+  },
+  "evaluation/queries.json": {
+    "bytes": 33009,
+    "sha256": "4194018792e264360669e1d32e03eb82401981301921ec07a5ec48af705b7988"
+  },
+  "evaluation/freeze.json": {
+    "bytes": 333,
+    "sha256": "e333e4d5cfba9e2be2da1c8f4ebddf91ba36de4fe233308417d1bd3c9b28fae8"
+  },
+  "reports/BASELINE_EVALUATION.json": {
+    "bytes": 41913,
+    "sha256": "e68aa9c82404760f2bcfafe0d1898f0dd0224ceafe36f612fb9f7c278a0de637"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checked_at": "2026-12-17T22:36:22+00:00",
+  "method": "CUA Chrome rendering of a local Sites preview; no public deployment",
+  "desktop": {
+    "layout_width_px": 1348,
+    "horizontal_overflow": false,
+    "observed_views": [
+      "Evidence desk",
+      "Retrieval evaluation",
+      "Collection & runs"
+    ]
+  },
+  "mobile": {
+    "frame_width_px": 390,
+    "layout_width_px": 375,
+    "horizontal_overflow": false,
+    "observed_states": [
+      "Evidence desk, filters collapsed",
+      "Evidence desk, filters expanded",
+      "Retrieval evaluation"
+    ]
+  },
+  "observed_interactions": [
+    "Deepfake example search returns Forensic Practices in Deepfake Detection first",
+    "Source terms highlighted in passage",
+    "Mobile filters expand",
+    "View change returns to top",
+    "Per-document Text capped labels visible in mobile accessibility tree"
+  ],
+  "application_console_errors": [],
+  "note": "Browser-extension messages excluded. Responsive Chrome frame review is not a physical-device or cross-browser test. Screenshots were inspected during the session, not retained as deliverable files.",
+  "site_html_sha256": "3648fafb1813c8fe62f8696fbb021f40859bc6c1e79295b0e6a3bea239dcbcb6",
+  "template_sha256": "4df9e9774421e286f950b5dc70e91ba1597bfc07b48245721d0ddaf8a514b6dd"
+}

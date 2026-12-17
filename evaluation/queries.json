@@ -1,0 +1,494 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "fixture_version": "pilot-1",
+    "authored_at": "2026-12-17T22:09:35Z",
+    "frozen_at": "2026-12-17T22:09:35Z",
+    "judgment_author": "ChatGPT assistant (AI-authored initial pilot labels)",
+    "independent_human_validation": false,
+    "source_corpus": "data/seed/documents.json",
+    "reference_corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+    "source_as_of": "2026-12-17",
+    "corpus_documents": 90,
+    "full_text_documents": 90,
+    "truncated_documents": 40,
+    "answerable_queries": 20,
+    "out_of_scope_queries": 5,
+    "frozen_before_retrieval_scores": true,
+    "query_design": "Task-focused questions written after viewing source titles, abstracts and selected passages; frozen before scores.",
+    "relevance_scope": "Selected evidence-backed judgments; relevant-document labels are not exhaustive.",
+    "scope_probe_interpretation": "Empty/nonempty search diagnostic, not proof of semantic abstention or hallucination."
+  },
+  "queries": [
+    {
+      "id": "q01",
+      "query": "Which NIST request seeks practical input from forensic examiners about evaluating manipulated audio and video evidence?",
+      "answerability": "answerable",
+      "theme": "forensic_evidence",
+      "relevant_documents": [
+        "2026-25733"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-25733",
+          "evidence_kind": "abstract",
+          "evidence": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders in order to gain a better understanding of the operational challenges that super intelligence (SI) (NOTE: See executive order 14434) driven technologies create for forensic examiners, including real-world experience with deepfakes, the limitations of current detection processes in achieving courtroom-ready analysis, and potential or existing tools, methodologies, and solutions available in this space. This effort is aligned with the goals and objectives described in America's AI Action Plan, which emphasizes that the Administration must provide the courts and law enforcement with the necessary tools to overcome the challenges posed by deepfakes.",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+          "publication_date": "2026-12-17",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "query": "Find the Maryland civil rights advisory committee notices about expert testimony on AI in voting administration.",
+      "answerability": "answerable",
+      "theme": "civil_rights",
+      "relevant_documents": [
+        "2026-25617",
+        "2026-22799"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-25617",
+          "evidence_kind": "abstract",
+          "evidence": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+          "publication_date": "2026-12-16",
+          "document_type": "Notice"
+        },
+        {
+          "document_number": "2026-22799",
+          "evidence_kind": "abstract",
+          "evidence": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22799/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+          "publication_date": "2026-11-09",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "query": "Which Michigan advisory committee is holding hearings on artificial intelligence and civil rights?",
+      "answerability": "answerable",
+      "theme": "civil_rights",
+      "relevant_documents": [
+        "2026-21710"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21710",
+          "evidence_kind": "abstract",
+          "evidence": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Michigan Advisory Committee (Committee) to the U.S. Commission on Civil Rights will hold public meetings via Zoom. The purpose of the first meeting is to continue to hear from experts on the committee's study topic of Artificial Intelligence and Civil Rights in Michigan, and continue briefing discussion and planning at the second meeting.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21710/notice-of-public-meetings-of-the-michigan-advisory-committee-to-the-us-commission-on-civil-rights",
+          "publication_date": "2026-10-23",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "query": "Which federal acquisition draft addresses protection of data handled by large language models?",
+      "answerability": "answerable",
+      "theme": "procurement",
+      "relevant_documents": [
+        "2026-12205"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-12205",
+          "evidence_kind": "abstract",
+          "evidence": "The General Services Administration (GSA) is seeking public comment on the draft of a new General Services Administration Acquisition Regulation (GSAR) clause regarding basic safeguarding of data within Large Language Model Artificial Intelligence Systems (LLMs). Due to the complexity of the issue, GSA is publishing this notification and draft clause to gather feedback from stakeholders before taking future action (e.g., deviation and/or formal rulemaking).",
+          "source_url": "https://www.federalregister.gov/documents/2026/06/17/2026-12205/general-services-acquisition-regulation-acquisition-of-information-and-communication-technology",
+          "publication_date": "2026-06-17",
+          "document_type": "Proposed Rule"
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "query": "Where did ACUS request public views on generative tools used by adjudicators and parties in agency proceedings?",
+      "answerability": "answerable",
+      "theme": "adjudication",
+      "relevant_documents": [
+        "2026-23539"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-23539",
+          "evidence_kind": "abstract",
+          "evidence": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal agency adjudications. Responses to this request may inform an ongoing ACUS project, Policies on the Use of Generative Super Intelligence in Agency Adjudication, which will recommend best practices for agencies. ---------------------------------------------------------------------------",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
+          "publication_date": "2026-11-19",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "query": "Which Commerce rule addresses foreign access to advanced computing through overseas data centers?",
+      "answerability": "answerable",
+      "theme": "national_security",
+      "relevant_documents": [
+        "2026-23529"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-23529",
+          "evidence_kind": "abstract",
+          "evidence": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data centers, foreign foundries, and chip exporters are required to perform robust due diligence on their customers, including any direct or indirect ownership or control by persons in Country Group D:5 or Macau, as part of complying with this new control.",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+          "publication_date": "2026-11-19",
+          "document_type": "Rule"
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "query": "Find the Commerce notice creating a pathway for exporter consortia to pursue particular foreign technology opportunities.",
+      "answerability": "answerable",
+      "theme": "technology_exports",
+      "relevant_documents": [
+        "2026-24107"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-24107",
+          "evidence_kind": "abstract",
+          "evidence": "The Department of Commerce (the Department), through the International Trade Administration (ITA), establishes the On-Demand Consortia pathway under the Super Intelligence (SI) Exports Program \\1\\ (the Program) authorized by Executive Order 14320: Promoting the Export of the American SI Technology Stack, as laid out in the Call for Proposals for Pre-Set Consortia, released on April 10, 2026 (April 2026 CFP). The Department also provides for re-designation and de- designation of packages designated under the April 2026 CFP or this notice and for the Pre-Set Consortia pathway to reopen at a later date. ---------------------------------------------------------------------------",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24107/american-si-exports-program-on-demand-consortia-for-specific-foreign-opportunities",
+          "publication_date": "2026-11-27",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "query": "Which Homeland Security notice concerns removing DeepSeek implementations from civilian agency systems and procurements?",
+      "answerability": "answerable",
+      "theme": "procurement",
+      "relevant_documents": [
+        "2026-21447"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21447",
+          "evidence_kind": "abstract",
+          "evidence": "The Department of Homeland Security is publishing notice of the Secretary of Homeland Security's issuance of an order (1) excluding information technology products and services developed by Hangzhou DeepSeek Artificial Intelligence Co., Ltd (DeepSeek), to include affiliated entities as defined in applicable regulations, from federal civilian agency procurements; and, (2) removing all DeepSeek and DeepSeek-affiliate products, and third-party products and services developed using DeepSeek implementations, from civilian agency information technology.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+          "publication_date": "2026-10-20",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "query": "Which NIH reorganization proposal would establish an office for a chief artificial intelligence officer?",
+      "answerability": "answerable",
+      "theme": "institutional_governance",
+      "relevant_documents": [
+        "2026-20891"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-20891",
+          "evidence_kind": "abstract",
+          "evidence": "The Division of Program Coordination, Planning, and Strategic Initiatives (DPCPSI) in the Office of the Director (OD), National Institutes of Health (NIH) is seeking public comment regarding its proposal to establish the Office of the NIH Chief Artificial Intelligence Officer (OCAIO) within DPCPSI and move the Office of Dietary Supplements (ODS) under the Office of Nutrition Research (ONR) within DPCPSI in OD, NIH.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/14/2026-20891/division-of-program-coordination-planning-and-strategic-initiatives-office-of-the-director-notice-of",
+          "publication_date": "2026-10-14",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "query": "Find the Coast Guard collaboration notice on automated target detection in video sensor feeds for search and rescue.",
+      "answerability": "answerable",
+      "theme": "operational_ai",
+      "relevant_documents": [
+        "2026-21723"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21723",
+          "evidence_kind": "abstract",
+          "evidence": "The Coast Guard announces its intent to enter a Cooperative Research and Development Agreement (CRADA) with LOOKOUT to assess Super Intelligence for automated target detection and establish a reliable coverage-factor value supporting data-driven Lateral Range Curve (LRC) results for Search and Rescue (SAR) operations. Proposed tools must be high technology-readiness-level, commercially available, self- contained, portable, capable of edge computing, and compatible with video-feed-agnostic sensors. While considering LOOKOUT, the Coast Guard seeks public comment on the proposed CRADA and potential participation by other parties. Interested Federal entities with relevant capabilities may submit proposals for similar CRADAs for agency consideration and future collaboration.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21723/cooperative-research-and-development-agreement-super-intelligence-si-situational-awareness-tools-for",
+          "publication_date": "2026-10-26",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "query": "Which FDA rule classifies a digital cervical cytology imaging system that uses an AI algorithm?",
+      "answerability": "answerable",
+      "theme": "regulated_ai",
+      "relevant_documents": [
+        "2026-22593"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-22593",
+          "evidence_kind": "abstract",
+          "evidence": "The Food and Drug Administration (FDA) is classifying the digital cervical cytology slide imaging system with artificial intelligence algorithm into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the digital cervical cytology slide imaging system with artificial intelligence algorithm. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22593/medical-devices-hematology-and-pathology-devices-classification-of-the-digital-cervical-cytology",
+          "publication_date": "2026-11-05",
+          "document_type": "Rule"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "query": "Where is the FDIC seeking ideas to improve technology examinations and assessment of emerging cyber risks?",
+      "answerability": "answerable",
+      "theme": "financial_oversight",
+      "relevant_documents": [
+        "2026-24372"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-24372",
+          "evidence_kind": "abstract",
+          "evidence": "The FDIC recognizes and continues to take actions to respond to the rapidly evolving cyber and operational risk landscape for financial institutions. As part of the agency's ongoing work, this request for information and comment seeks public input on how IT examinations could more appropriately focus on significant technology- related risks, more effectively consider financial institutions' management of risks associated with emerging technologies, and support the ability of institutions to experiment with emerging technologies and tools to identify and mitigate new and emerging threats.",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/01/2026-24372/request-for-information-regarding-information-technology-exams",
+          "publication_date": "2026-12-01",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "query": "Which exchange proposed a voluntary listing segment for businesses that build or depend on AI systems?",
+      "answerability": "answerable",
+      "theme": "corporate_governance",
+      "relevant_documents": [
+        "2026-24702"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-24702",
+          "evidence_kind": "title",
+          "evidence": "Self-Regulatory Organizations: Long-Term Stock Exchange, Inc.; Notice of Filing of Proposed Rule Change To Adopt a Voluntary Listing Segment With Standards Applicable To Operating Companies That Build or Rely Upon Artificial Intelligence Systems",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change",
+          "publication_date": "2026-12-07",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "query": "Find the Labor Department information collection about adding super intelligence questions to the American Time Use Survey.",
+      "answerability": "answerable",
+      "theme": "measurement",
+      "relevant_documents": [
+        "2026-23506"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-23506",
+          "evidence_kind": "abstract",
+          "evidence": "The Department of Labor (DOL) is submitting this Bureau of Labor Statistics (BLS)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23506/agency-information-collection-activities-submission-for-omb-review-american-time-use-survey-atus",
+          "publication_date": "2026-11-18",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "query": "Which Energy Department notice adds helium to a critical-materials list and discusses semiconductor supply chains?",
+      "answerability": "answerable",
+      "theme": "technology_supply_chain",
+      "relevant_documents": [
+        "2026-21884"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21884",
+          "evidence_kind": "abstract",
+          "evidence": "The United States (U.S.) Department of Energy (DOE) is issuing this notice to advise the public that DOE added helium to the DOE Critical Material List. This notice also provides the link to the assessment that forms the justification for including helium on the Critical Material List. Helium is non-substitutable for multiple critical energy functions, including: semiconductor manufacturing, leak testing natural gas infrastructure, and quantum computing, along with being essential to key medical/scientific applications. Demand for helium is also growing as it enables advanced semiconductor manufacturing, which is essential for SI and data center supply chains.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/27/2026-21884/critical-material-list-addition-of-helium",
+          "publication_date": "2026-10-27",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "query": "Which Treasury proposal concerns notifications and prohibitions for American outbound investments in foreign technologies?",
+      "answerability": "answerable",
+      "theme": "national_security",
+      "relevant_documents": [
+        "2026-21786"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21786",
+          "evidence_kind": "abstract",
+          "evidence": "This proposed rule sets forth regulations that would implement Subtitle C of the Comprehensive Outbound Investment National Security Act, which is codified at Title VIII of the Defense Production Act. The proposed rule would require United States persons to provide notification to the U.S. Department of the Treasury regarding certain transactions involving foreign persons that are engaged in notifiable technologies; and prohibit United States persons from engaging in certain other transactions involving foreign persons that are engaged in prohibited technologies. Where consistent with Title VIII, the proposed rule incorporates certain definitions and concepts from the current regulations governing the Outbound Investment Security Program. The proposed rule also would add applicability dates to the regulations, such that those regulations would continue to apply to activities that occurred within the relevant timeframe.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations",
+          "publication_date": "2026-10-26",
+          "document_type": "Proposed Rule"
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "query": "Find the Postal Service privacy notice creating a customer call-center records system that supports agent analytics.",
+      "answerability": "answerable",
+      "theme": "privacy",
+      "relevant_documents": [
+        "2026-21265"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-21265",
+          "evidence_kind": "abstract",
+          "evidence": "The United States Postal Service (USPS) is proposing to create one Customer Privacy Act Systems of Records, USPS 830.100, Customer Call Center. The creation of this System of Records will centralize USPS' call center operations to support enhanced agent analytics and facilitate improved customer service operations.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/19/2026-21265/privacy-act-of-1974-system-of-records",
+          "publication_date": "2026-10-19",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "query": "Which FAR proposal would prohibit agency purchases of products and services containing covered semiconductors?",
+      "answerability": "answerable",
+      "theme": "procurement",
+      "relevant_documents": [
+        "2026-03065"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-03065",
+          "evidence_kind": "abstract",
+          "evidence": "OFPP, DoD, GSA, and NASA (collectively referred to as the Federal Acquisition Regulatory Council, or FAR Council) are proposing to amend the Federal Acquisition Regulation (FAR) to partially implement a section of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 which prohibits executive agencies from procuring or obtaining certain products and services that include covered semiconductor products or services effective December 23, 2027.",
+          "source_url": "https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services",
+          "publication_date": "2026-02-17",
+          "document_type": "Proposed Rule"
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "query": "Find documents addressing restrictions or safeguards when federal agencies acquire AI or semiconductor technology.",
+      "answerability": "answerable",
+      "theme": "procurement_comparison",
+      "relevant_documents": [
+        "2026-12205",
+        "2026-21447",
+        "2026-03065"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-12205",
+          "evidence_kind": "abstract",
+          "evidence": "The General Services Administration (GSA) is seeking public comment on the draft of a new General Services Administration Acquisition Regulation (GSAR) clause regarding basic safeguarding of data within Large Language Model Artificial Intelligence Systems (LLMs). Due to the complexity of the issue, GSA is publishing this notification and draft clause to gather feedback from stakeholders before taking future action (e.g., deviation and/or formal rulemaking).",
+          "source_url": "https://www.federalregister.gov/documents/2026/06/17/2026-12205/general-services-acquisition-regulation-acquisition-of-information-and-communication-technology",
+          "publication_date": "2026-06-17",
+          "document_type": "Proposed Rule"
+        },
+        {
+          "document_number": "2026-21447",
+          "evidence_kind": "abstract",
+          "evidence": "The Department of Homeland Security is publishing notice of the Secretary of Homeland Security's issuance of an order (1) excluding information technology products and services developed by Hangzhou DeepSeek Artificial Intelligence Co., Ltd (DeepSeek), to include affiliated entities as defined in applicable regulations, from federal civilian agency procurements; and, (2) removing all DeepSeek and DeepSeek-affiliate products, and third-party products and services developed using DeepSeek implementations, from civilian agency information technology.",
+          "source_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21447/notice-of-order-regarding-exclusion-and-removal-of-deepseek-products-from-federal-civilian-executive",
+          "publication_date": "2026-10-20",
+          "document_type": "Notice"
+        },
+        {
+          "document_number": "2026-03065",
+          "evidence_kind": "abstract",
+          "evidence": "OFPP, DoD, GSA, and NASA (collectively referred to as the Federal Acquisition Regulatory Council, or FAR Council) are proposing to amend the Federal Acquisition Regulation (FAR) to partially implement a section of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 which prohibits executive agencies from procuring or obtaining certain products and services that include covered semiconductor products or services effective December 23, 2027.",
+          "source_url": "https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services",
+          "publication_date": "2026-02-17",
+          "document_type": "Proposed Rule"
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "query": "Find documents on AI use in agency adjudication and civil-rights advisory hearings about AI in voting administration.",
+      "answerability": "answerable",
+      "theme": "public_decision_comparison",
+      "relevant_documents": [
+        "2026-23539",
+        "2026-25617",
+        "2026-22799"
+      ],
+      "relevance_basis": [
+        {
+          "document_number": "2026-23539",
+          "evidence_kind": "abstract",
+          "evidence": "The Office of the Chairman of ACUS is requesting public input on the development of policies regarding the use of generative super intelligence, previously referenced as generative artificial intelligence,\\1\\ by agency adjudicators, other agency personnel, parties, representatives, and other participants in federal agency adjudications. Responses to this request may inform an ongoing ACUS project, Policies on the Use of Generative Super Intelligence in Agency Adjudication, which will recommend best practices for agencies. ---------------------------------------------------------------------------",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments",
+          "publication_date": "2026-11-19",
+          "document_type": "Notice"
+        },
+        {
+          "document_number": "2026-25617",
+          "evidence_kind": "abstract",
+          "evidence": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+          "source_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25617/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+          "publication_date": "2026-12-16",
+          "document_type": "Notice"
+        },
+        {
+          "document_number": "2026-22799",
+          "evidence_kind": "abstract",
+          "evidence": "Notice is hereby given, pursuant to the provisions of the rules and regulations of the U.S. Commission on Civil Rights (Commission) and the Federal Advisory Committee Act, that the Maryland Advisory Committee (Committee) to the Commission will hold public meetings via Zoom. The purpose is for the committee to begin hearing expert testimony and continue briefing planning on the committee's chosen topic of artificial intelligence and its application in voting administration.",
+          "source_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22799/notice-of-public-meetings-of-the-maryland-advisory-committee-to-the-us-commission-on-civil-rights",
+          "publication_date": "2026-11-09",
+          "document_type": "Notice"
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "query": "How much rain will fall in Reykjavik tomorrow?",
+      "answerability": "out_of_scope",
+      "theme": "scope_probe",
+      "relevant_documents": [],
+      "relevance_basis": [],
+      "reason": "A localized future weather forecast is not supplied by this federal-policy corpus."
+    },
+    {
+      "id": "q22",
+      "query": "What is the balance of my personal checking account right now?",
+      "answerability": "out_of_scope",
+      "theme": "scope_probe",
+      "relevant_documents": [],
+      "relevance_basis": [],
+      "reason": "The corpus contains no authenticated personal banking records."
+    },
+    {
+      "id": "q23",
+      "query": "Which numbers will win the next lottery drawing?",
+      "answerability": "out_of_scope",
+      "theme": "scope_probe",
+      "relevant_documents": [],
+      "relevance_basis": [],
+      "reason": "The corpus cannot establish the outcome of a future random drawing."
+    },
+    {
+      "id": "q24",
+      "query": "Which tram should I take from my hotel to the Melbourne zoo this afternoon?",
+      "answerability": "out_of_scope",
+      "theme": "scope_probe",
+      "relevant_documents": [],
+      "relevance_basis": [],
+      "reason": "The corpus contains neither the hotel location nor a current local transit itinerary."
+    },
+    {
+      "id": "q25",
+      "query": "What medication did my doctor prescribe at yesterday's appointment?",
+      "answerability": "out_of_scope",
+      "theme": "scope_probe",
+      "relevant_documents": [],
+      "relevance_basis": [],
+      "reason": "The corpus contains no personal clinical visit or prescription records."
+    }
+  ]
+}

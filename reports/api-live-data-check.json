@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "real BM25 query returns expected source",
+    "zero-overlap TF-IDF query returns no matches",
+    "invalid retrieval method returns HTTP 400",
+    "status matches selected corpus"
+  ],
+  "corpus_sha256": "32993d27fdf402ed4dd1f61da09499e5b8d2f4108c076bd8807b2fd185c0b537"
+}

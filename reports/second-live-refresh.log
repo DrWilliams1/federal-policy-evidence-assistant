@@ -1,0 +1,313 @@
+Discovered 90 unique documents across 3 searches
+Processed 10/90 documents; full text 10
+Processed 20/90 documents; full text 20
+Processed 30/90 documents; full text 30
+Processed 40/90 documents; full text 40
+Processed 50/90 documents; full text 50
+Processed 60/90 documents; full text 60
+Processed 70/90 documents; full text 70
+Processed 80/90 documents; full text 80
+Processed 90/90 documents; full text 90
+{
+  "project_title": "Federal Policy Evidence Assistant",
+  "schema_version": 1,
+  "generated_at": "2026-12-17T22:09:33Z",
+  "last_success_at": "2026-12-17T22:09:33Z",
+  "mode": "live_api_snapshot",
+  "run_id": "20261217T220924Z-de0bb12a",
+  "as_of": "2026-12-17",
+  "lookback_days": 365,
+  "window_start": "2025-12-17",
+  "document_count": 90,
+  "source": "Federal Register API",
+  "retrieval_method": "BM25 baseline",
+  "topics": [
+    {
+      "id": "ai_governance",
+      "label": "AI governance"
+    },
+    {
+      "id": "automated_decisions",
+      "label": "Automated decisions"
+    },
+    {
+      "id": "ai_procurement",
+      "label": "AI procurement"
+    }
+  ],
+  "agencies": [
+    {
+      "id": "administrative-conference-of-the-united-states",
+      "label": "Administrative Conference of the United States"
+    },
+    {
+      "id": "agriculture-department",
+      "label": "Agriculture Department"
+    },
+    {
+      "id": "alcohol-tobacco-firearms-and-explosives-bureau",
+      "label": "Alcohol, Tobacco, Firearms, and Explosives Bureau"
+    },
+    {
+      "id": "antitrust-division",
+      "label": "Antitrust Division"
+    },
+    {
+      "id": "centers-for-medicare-medicaid-services",
+      "label": "Centers for Medicare & Medicaid Services"
+    },
+    {
+      "id": "children-and-families-administration",
+      "label": "Children and Families Administration"
+    },
+    {
+      "id": "civil-rights-commission",
+      "label": "Civil Rights Commission"
+    },
+    {
+      "id": "coast-guard",
+      "label": "Coast Guard"
+    },
+    {
+      "id": "commerce-department",
+      "label": "Commerce Department"
+    },
+    {
+      "id": "commodity-futures-trading-commission",
+      "label": "Commodity Futures Trading Commission"
+    },
+    {
+      "id": "copyright-office-library-of-congress",
+      "label": "Copyright Office, Library of Congress"
+    },
+    {
+      "id": "defense-department",
+      "label": "Defense Department"
+    },
+    {
+      "id": "education-department",
+      "label": "Education Department"
+    },
+    {
+      "id": "employment-and-training-administration",
+      "label": "Employment and Training Administration"
+    },
+    {
+      "id": "energy-department",
+      "label": "Energy Department"
+    },
+    {
+      "id": "environmental-protection-agency",
+      "label": "Environmental Protection Agency"
+    },
+    {
+      "id": "executive-office-of-the-president",
+      "label": "Executive Office of the President"
+    },
+    {
+      "id": "federal-aviation-administration",
+      "label": "Federal Aviation Administration"
+    },
+    {
+      "id": "federal-communications-commission",
+      "label": "Federal Communications Commission"
+    },
+    {
+      "id": "federal-deposit-insurance-corporation",
+      "label": "Federal Deposit Insurance Corporation"
+    },
+    {
+      "id": "federal-energy-regulatory-commission",
+      "label": "Federal Energy Regulatory Commission"
+    },
+    {
+      "id": "federal-financial-institutions-examination-council",
+      "label": "Federal Financial Institutions Examination Council"
+    },
+    {
+      "id": "federal-procurement-policy-office",
+      "label": "Federal Procurement Policy Office"
+    },
+    {
+      "id": "federal-trade-commission",
+      "label": "Federal Trade Commission"
+    },
+    {
+      "id": "financial-crimes-enforcement-network",
+      "label": "Financial Crimes Enforcement Network"
+    },
+    {
+      "id": "food-and-drug-administration",
+      "label": "Food and Drug Administration"
+    },
+    {
+      "id": "food-and-nutrition-administration",
+      "label": "Food and Nutrition Administration"
+    },
+    {
+      "id": "foreign-assets-control-office",
+      "label": "Foreign Assets Control Office"
+    },
+    {
+      "id": "forest-service",
+      "label": "Forest Service"
+    },
+    {
+      "id": "general-services-administration",
+      "label": "General Services Administration"
+    },
+    {
+      "id": "health-and-human-services-department",
+      "label": "Health and Human Services Department"
+    },
+    {
+      "id": "homeland-security-department",
+      "label": "Homeland Security Department"
+    },
+    {
+      "id": "industry-and-security-bureau",
+      "label": "Industry and Security Bureau"
+    },
+    {
+      "id": "internal-revenue-service",
+      "label": "Internal Revenue Service"
+    },
+    {
+      "id": "international-trade-administration",
+      "label": "International Trade Administration"
+    },
+    {
+      "id": "international-trade-commission",
+      "label": "International Trade Commission"
+    },
+    {
+      "id": "investment-security-office",
+      "label": "Investment Security Office"
+    },
+    {
+      "id": "justice-department",
+      "label": "Justice Department"
+    },
+    {
+      "id": "labor-department",
+      "label": "Labor Department"
+    },
+    {
+      "id": "labor-statistics-bureau",
+      "label": "Labor Statistics Bureau"
+    },
+    {
+      "id": "legal-services-corporation",
+      "label": "Legal Services Corporation"
+    },
+    {
+      "id": "library-of-congress",
+      "label": "Library of Congress"
+    },
+    {
+      "id": "management-and-budget-office",
+      "label": "Management and Budget Office"
+    },
+    {
+      "id": "national-aeronautics-and-space-administration",
+      "label": "National Aeronautics and Space Administration"
+    },
+    {
+      "id": "national-credit-union-administration",
+      "label": "National Credit Union Administration"
+    },
+    {
+      "id": "national-institute-of-standards-and-technology",
+      "label": "National Institute of Standards and Technology"
+    },
+    {
+      "id": "national-institutes-of-health",
+      "label": "National Institutes of Health"
+    },
+    {
+      "id": "nuclear-regulatory-commission",
+      "label": "Nuclear Regulatory Commission"
+    },
+    {
+      "id": "",
+      "label": "Office of the Secretary"
+    },
+    {
+      "id": "postal-service",
+      "label": "Postal Service"
+    },
+    {
+      "id": "regulatory-information-service-center",
+      "label": "Regulatory Information Service Center"
+    },
+    {
+      "id": "securities-and-exchange-commission",
+      "label": "Securities and Exchange Commission"
+    },
+    {
+      "id": "social-security-administration",
+      "label": "Social Security Administration"
+    },
+    {
+      "id": "state-justice-institute",
+      "label": "State Justice Institute"
+    },
+    {
+      "id": "transportation-department",
+      "label": "Transportation Department"
+    },
+    {
+      "id": "treasury-department",
+      "label": "Treasury Department"
+    },
+    {
+      "id": "u-s-customs-and-border-protection",
+      "label": "U.S. Customs and Border Protection"
+    },
+    {
+      "id": "wage-and-hour-division",
+      "label": "Wage and Hour Division"
+    }
+  ],
+  "queries": [
+    {
+      "topic": "ai_governance",
+      "query": "\"artificial intelligence\"",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=90&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-17&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-17&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+      "reported_matches": 321,
+      "downloaded_candidates": 90,
+      "truncated": true
+    },
+    {
+      "topic": "automated_decisions",
+      "query": "\"automated decision\"",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=90&order=newest&conditions%5Bterm%5D=%22automated+decision%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-17&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-17&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+      "reported_matches": 5,
+      "downloaded_candidates": 5,
+      "truncated": false
+    },
+    {
+      "topic": "ai_procurement",
+      "query": "\"artificial intelligence\" AND (procurement OR acquisition)",
+      "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=90&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22+AND+%28procurement+OR+acquisition%29&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-17&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-17&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+      "reported_matches": 39,
+      "downloaded_candidates": 39,
+      "truncated": false
+    }
+  ],
+  "selection": "Topic-balanced bounded sample from the newest page of each query; not exhaustive",
+  "max_documents": 90,
+  "candidate_count": 119,
+  "selection_capped": true,
+  "content_coverage": {
+    "full_text_documents": 90,
+    "metadata_only_documents": 0,
+    "truncated_documents": 40
+  },
+  "new_documents": 0,
+  "changed_documents": 0,
+  "corpus_sha256": "32993d27fdf402ed4dd1f61da09499e5b8d2f4108c076bd8807b2fd185c0b537",
+  "api_requests": 3,
+  "warnings": [],
+  "legal_status": "Research aid. Verify against the linked official PDF. Publication type is not a legal applicability decision."
+}

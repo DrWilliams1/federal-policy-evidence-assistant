@@ -1,0 +1,1533 @@
+{
+  "schema_version": 1,
+  "evaluation_kind": "AI-authored provisional retrieval pilot",
+  "independent_human_validation": false,
+  "corpus_documents": 90,
+  "corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+  "reference_corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+  "matches_reference_corpus": true,
+  "queries_sha256": "4194018792e264360669e1d32e03eb82401981301921ec07a5ec48af705b7988",
+  "query_count": 25,
+  "summary": "Initial AI-authored pilot judgments; no independent human relevance review. Results describe this fixture and corpus only. Out-of-scope result rates measure search behavior, not generated-answer correctness.",
+  "limitations": [
+    "Query authors and relevance judges are AI assistants, not independent human reviewers.",
+    "Relevance labels are a small selected set, not exhaustive relevance judgments.",
+    "Query writing had access to the sampled source documents.",
+    "No claims about legal correctness, complete policy coverage, or production readiness.",
+    "An empty search result is not proof that no relevant policy exists.",
+    "A nonempty result for an out-of-scope query is not itself a hallucination.",
+    "Changing the corpus or fixture affects comparability; hashes identify both."
+  ],
+  "fixture_metadata": {
+    "schema_version": 1,
+    "fixture_version": "pilot-1",
+    "authored_at": "2026-12-17T22:09:35Z",
+    "frozen_at": "2026-12-17T22:09:35Z",
+    "judgment_author": "ChatGPT assistant (AI-authored initial pilot labels)",
+    "independent_human_validation": false,
+    "source_corpus": "data/seed/documents.json",
+    "reference_corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+    "source_as_of": "2026-12-17",
+    "corpus_documents": 90,
+    "full_text_documents": 90,
+    "truncated_documents": 40,
+    "answerable_queries": 20,
+    "out_of_scope_queries": 5,
+    "frozen_before_retrieval_scores": true,
+    "query_design": "Task-focused questions written after viewing source titles, abstracts and selected passages; frozen before scores.",
+    "relevance_scope": "Selected evidence-backed judgments; relevant-document labels are not exhaustive.",
+    "scope_probe_interpretation": "Empty/nonempty search diagnostic, not proof of semantic abstention or hallucination."
+  },
+  "methods": [
+    {
+      "method": "bm25",
+      "answerable_queries": 20,
+      "out_of_scope_queries": 5,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.9666666666666667,
+      "mrr_at_5": 0.9666666666666667,
+      "out_of_scope_nonempty_rate": 1.0,
+      "out_of_scope_empty_rate": 0.0,
+      "median_query_latency_ms": 22.0127
+    },
+    {
+      "method": "tfidf",
+      "answerable_queries": 20,
+      "out_of_scope_queries": 5,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.9666666666666667,
+      "mrr_at_5": 0.9666666666666667,
+      "out_of_scope_nonempty_rate": 1.0,
+      "out_of_scope_empty_rate": 0.0,
+      "median_query_latency_ms": 21.9304
+    },
+    {
+      "method": "lsa",
+      "answerable_queries": 20,
+      "out_of_scope_queries": 5,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.9666666666666667,
+      "mrr_at_5": 0.975,
+      "out_of_scope_nonempty_rate": 1.0,
+      "out_of_scope_empty_rate": 0.0,
+      "median_query_latency_ms": 20.8726
+    }
+  ],
+  "per_query": [
+    {
+      "method": "bm25",
+      "id": "q01",
+      "query": "Which NIST request seeks practical input from forensic examiners about evaluating manipulated audio and video evidence?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25733"
+      ],
+      "retrieved_documents": [
+        "2026-25733",
+        "2026-24372",
+        "2026-12205",
+        "2026-21939",
+        "2026-24969"
+      ],
+      "latency_ms": 13.1815,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q02",
+      "query": "Find the Maryland civil rights advisory committee notices about expert testimony on AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-25617",
+        "2026-22799",
+        "2026-21786",
+        "2025-23298",
+        "2026-16603"
+      ],
+      "latency_ms": 19.0678,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q03",
+      "query": "Which Michigan advisory committee is holding hearings on artificial intelligence and civil rights?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21710"
+      ],
+      "retrieved_documents": [
+        "2026-21710",
+        "2026-14439",
+        "2026-25617",
+        "2026-22799",
+        "2025-23298"
+      ],
+      "latency_ms": 11.455,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q04",
+      "query": "Which federal acquisition draft addresses protection of data handled by large language models?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205"
+      ],
+      "retrieved_documents": [
+        "2026-12205",
+        "2026-21505",
+        "2026-24702",
+        "2026-09095",
+        "2026-21786"
+      ],
+      "latency_ms": 23.3923,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q05",
+      "query": "Where did ACUS request public views on generative tools used by adjudicators and parties in agency proceedings?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539"
+      ],
+      "retrieved_documents": [
+        "2026-23539",
+        "2026-21939",
+        "2026-24702",
+        "2026-21786",
+        "2026-12205"
+      ],
+      "latency_ms": 20.4919,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q06",
+      "query": "Which Commerce rule addresses foreign access to advanced computing through overseas data centers?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23529"
+      ],
+      "retrieved_documents": [
+        "2026-23529",
+        "2026-21786",
+        "2026-21939",
+        "2026-25225",
+        "2026-03065"
+      ],
+      "latency_ms": 42.6058,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q07",
+      "query": "Find the Commerce notice creating a pathway for exporter consortia to pursue particular foreign technology opportunities.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24107"
+      ],
+      "retrieved_documents": [
+        "2026-24107",
+        "2026-23529",
+        "2026-22615",
+        "2026-25225",
+        "2026-03065"
+      ],
+      "latency_ms": 26.3458,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q08",
+      "query": "Which Homeland Security notice concerns removing DeepSeek implementations from civilian agency systems and procurements?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21447"
+      ],
+      "retrieved_documents": [
+        "2026-21447",
+        "2026-03065",
+        "2026-21943",
+        "2026-18370",
+        "2026-14539"
+      ],
+      "latency_ms": 18.393,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q09",
+      "query": "Which NIH reorganization proposal would establish an office for a chief artificial intelligence officer?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-20891"
+      ],
+      "retrieved_documents": [
+        "2026-20891",
+        "2026-21948",
+        "2026-14439",
+        "2026-15297",
+        "2026-23960"
+      ],
+      "latency_ms": 17.2717,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q10",
+      "query": "Find the Coast Guard collaboration notice on automated target detection in video sensor feeds for search and rescue.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21723"
+      ],
+      "retrieved_documents": [
+        "2026-21723",
+        "2026-00484",
+        "2026-24372",
+        "2026-25733",
+        "2026-16603"
+      ],
+      "latency_ms": 8.8076,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q11",
+      "query": "Which FDA rule classifies a digital cervical cytology imaging system that uses an AI algorithm?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-22593"
+      ],
+      "retrieved_documents": [
+        "2026-22593",
+        "2026-07203",
+        "2026-15297",
+        "2026-23529",
+        "2025-23896"
+      ],
+      "latency_ms": 24.5011,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q12",
+      "query": "Where is the FDIC seeking ideas to improve technology examinations and assessment of emerging cyber risks?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24372"
+      ],
+      "retrieved_documents": [
+        "2026-24372",
+        "2026-06963",
+        "2026-24969",
+        "2026-07033",
+        "2026-16603"
+      ],
+      "latency_ms": 23.1791,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q13",
+      "query": "Which exchange proposed a voluntary listing segment for businesses that build or depend on AI systems?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24702"
+      ],
+      "retrieved_documents": [
+        "2026-24702",
+        "2025-23896",
+        "2026-21149",
+        "2026-21786",
+        "2026-22615"
+      ],
+      "latency_ms": 30.0039,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q14",
+      "query": "Find the Labor Department information collection about adding super intelligence questions to the American Time Use Survey.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23506"
+      ],
+      "retrieved_documents": [
+        "2026-23506",
+        "2026-24939",
+        "2026-22615",
+        "2026-14327",
+        "2026-21786"
+      ],
+      "latency_ms": 17.6686,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q15",
+      "query": "Which Energy Department notice adds helium to a critical-materials list and discusses semiconductor supply chains?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21884"
+      ],
+      "retrieved_documents": [
+        "2026-21884",
+        "2026-03065",
+        "2026-23529",
+        "2026-18370",
+        "2026-21786"
+      ],
+      "latency_ms": 19.2366,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q16",
+      "query": "Which Treasury proposal concerns notifications and prohibitions for American outbound investments in foreign technologies?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21786"
+      ],
+      "retrieved_documents": [
+        "2026-21786",
+        "2026-24107",
+        "2026-09915",
+        "2026-16603",
+        "2026-14679"
+      ],
+      "latency_ms": 23.1123,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q17",
+      "query": "Find the Postal Service privacy notice creating a customer call-center records system that supports agent analytics.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21265"
+      ],
+      "retrieved_documents": [
+        "2026-21265",
+        "2026-18366",
+        "2026-14679",
+        "2026-15297",
+        "2026-21658"
+      ],
+      "latency_ms": 22.0127,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q18",
+      "query": "Which FAR proposal would prohibit agency purchases of products and services containing covered semiconductors?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-03065",
+        "2026-23529",
+        "2026-21658",
+        "2026-21786",
+        "2026-16603"
+      ],
+      "latency_ms": 32.2423,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q19",
+      "query": "Find documents addressing restrictions or safeguards when federal agencies acquire AI or semiconductor technology.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205",
+        "2026-21447",
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-21786",
+        "2026-23529",
+        "2026-03065",
+        "2026-25225",
+        "2026-21939"
+      ],
+      "latency_ms": 27.7261,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "bm25",
+      "id": "q20",
+      "query": "Find documents on AI use in agency adjudication and civil-rights advisory hearings about AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539",
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-23539",
+        "2026-21786",
+        "2026-25617",
+        "2026-22799",
+        "2026-22443"
+      ],
+      "latency_ms": 12.7282,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "bm25",
+      "id": "q21",
+      "query": "How much rain will fall in Reykjavik tomorrow?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2025-23896",
+        "2026-16981",
+        "2025-23298",
+        "2026-21943",
+        "2026-10013"
+      ],
+      "latency_ms": 26.323,
+      "returned_any_results": true
+    },
+    {
+      "method": "bm25",
+      "id": "q22",
+      "query": "What is the balance of my personal checking account right now?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-21658",
+        "2026-09095",
+        "2026-23960",
+        "2026-14327",
+        "2026-22174"
+      ],
+      "latency_ms": 28.4118,
+      "returned_any_results": true
+    },
+    {
+      "method": "bm25",
+      "id": "q23",
+      "query": "Which numbers will win the next lottery drawing?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-09112",
+        "2026-11854",
+        "2026-22615",
+        "2026-21420",
+        "2026-22047"
+      ],
+      "latency_ms": 15.7208,
+      "returned_any_results": true
+    },
+    {
+      "method": "bm25",
+      "id": "q24",
+      "query": "Which tram should I take from my hotel to the Melbourne zoo this afternoon?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-22112",
+        "2026-03065",
+        "2026-21420",
+        "2026-20078",
+        "2026-21658"
+      ],
+      "latency_ms": 15.9119,
+      "returned_any_results": true
+    },
+    {
+      "method": "bm25",
+      "id": "q25",
+      "query": "What medication did my doctor prescribe at yesterday's appointment?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-21420",
+        "2025-23896",
+        "2026-22174",
+        "2026-15297",
+        "2025-23298"
+      ],
+      "latency_ms": 27.4637,
+      "returned_any_results": true
+    },
+    {
+      "method": "tfidf",
+      "id": "q01",
+      "query": "Which NIST request seeks practical input from forensic examiners about evaluating manipulated audio and video evidence?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25733"
+      ],
+      "retrieved_documents": [
+        "2026-25733",
+        "2026-24372",
+        "2026-22799",
+        "2026-12205",
+        "2026-25617"
+      ],
+      "latency_ms": 12.4084,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q02",
+      "query": "Find the Maryland civil rights advisory committee notices about expert testimony on AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-25617",
+        "2026-22799",
+        "2026-21710",
+        "2026-21786",
+        "2026-09112"
+      ],
+      "latency_ms": 15.5353,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q03",
+      "query": "Which Michigan advisory committee is holding hearings on artificial intelligence and civil rights?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21710"
+      ],
+      "retrieved_documents": [
+        "2026-21710",
+        "2026-25617",
+        "2026-22799",
+        "2026-21966",
+        "2026-09112"
+      ],
+      "latency_ms": 8.3018,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q04",
+      "query": "Which federal acquisition draft addresses protection of data handled by large language models?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205"
+      ],
+      "retrieved_documents": [
+        "2026-12205",
+        "2026-24372",
+        "2026-21948",
+        "2026-24702",
+        "2026-21786"
+      ],
+      "latency_ms": 21.9304,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q05",
+      "query": "Where did ACUS request public views on generative tools used by adjudicators and parties in agency proceedings?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539"
+      ],
+      "retrieved_documents": [
+        "2026-23539",
+        "2026-23506",
+        "2026-21723",
+        "2026-24266",
+        "2026-25733"
+      ],
+      "latency_ms": 12.0366,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q06",
+      "query": "Which Commerce rule addresses foreign access to advanced computing through overseas data centers?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23529"
+      ],
+      "retrieved_documents": [
+        "2026-23529",
+        "2026-21786",
+        "2026-17843",
+        "2026-24107",
+        "2026-24372"
+      ],
+      "latency_ms": 23.9189,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q07",
+      "query": "Find the Commerce notice creating a pathway for exporter consortia to pursue particular foreign technology opportunities.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24107"
+      ],
+      "retrieved_documents": [
+        "2026-24107",
+        "2026-23529",
+        "2026-22615",
+        "2026-17843",
+        "2026-03065"
+      ],
+      "latency_ms": 26.242,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q08",
+      "query": "Which Homeland Security notice concerns removing DeepSeek implementations from civilian agency systems and procurements?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21447"
+      ],
+      "retrieved_documents": [
+        "2026-21447",
+        "2026-03065",
+        "2026-17843",
+        "2026-09112",
+        "2026-21943"
+      ],
+      "latency_ms": 19.7586,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q09",
+      "query": "Which NIH reorganization proposal would establish an office for a chief artificial intelligence officer?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-20891"
+      ],
+      "retrieved_documents": [
+        "2026-20891",
+        "2026-22112",
+        "2026-21948",
+        "2026-21265",
+        "2026-21254"
+      ],
+      "latency_ms": 10.906,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q10",
+      "query": "Find the Coast Guard collaboration notice on automated target detection in video sensor feeds for search and rescue.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21723"
+      ],
+      "retrieved_documents": [
+        "2026-21723",
+        "2026-00484",
+        "2026-25733",
+        "2026-24372",
+        "2026-23155"
+      ],
+      "latency_ms": 10.322,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q11",
+      "query": "Which FDA rule classifies a digital cervical cytology imaging system that uses an AI algorithm?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-22593"
+      ],
+      "retrieved_documents": [
+        "2026-22593",
+        "2026-07203",
+        "2025-23896",
+        "2026-22739",
+        "2026-23529"
+      ],
+      "latency_ms": 33.0038,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q12",
+      "query": "Where is the FDIC seeking ideas to improve technology examinations and assessment of emerging cyber risks?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24372"
+      ],
+      "retrieved_documents": [
+        "2026-24372",
+        "2026-24969",
+        "2026-06963",
+        "2026-07033",
+        "2026-21254"
+      ],
+      "latency_ms": 24.9543,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q13",
+      "query": "Which exchange proposed a voluntary listing segment for businesses that build or depend on AI systems?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24702"
+      ],
+      "retrieved_documents": [
+        "2026-24702",
+        "2026-23427",
+        "2026-23650",
+        "2026-23649",
+        "2026-23425"
+      ],
+      "latency_ms": 31.3883,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q14",
+      "query": "Find the Labor Department information collection about adding super intelligence questions to the American Time Use Survey.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23506"
+      ],
+      "retrieved_documents": [
+        "2026-23506",
+        "2026-23539",
+        "2026-24107",
+        "2026-22047",
+        "2026-21578"
+      ],
+      "latency_ms": 10.3429,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q15",
+      "query": "Which Energy Department notice adds helium to a critical-materials list and discusses semiconductor supply chains?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21884"
+      ],
+      "retrieved_documents": [
+        "2026-21884",
+        "2026-03065",
+        "2026-18370",
+        "2026-17843",
+        "2026-21786"
+      ],
+      "latency_ms": 20.8563,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q16",
+      "query": "Which Treasury proposal concerns notifications and prohibitions for American outbound investments in foreign technologies?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21786"
+      ],
+      "retrieved_documents": [
+        "2026-21786",
+        "2026-24107",
+        "2026-21265",
+        "2026-09915",
+        "2026-24266"
+      ],
+      "latency_ms": 20.4292,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q17",
+      "query": "Find the Postal Service privacy notice creating a customer call-center records system that supports agent analytics.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21265"
+      ],
+      "retrieved_documents": [
+        "2026-21265",
+        "2026-18366",
+        "2026-18370",
+        "2026-14679",
+        "2026-09203"
+      ],
+      "latency_ms": 25.401,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q18",
+      "query": "Which FAR proposal would prohibit agency purchases of products and services containing covered semiconductors?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-03065",
+        "2026-21447",
+        "2026-17843",
+        "2026-21786",
+        "2026-21658"
+      ],
+      "latency_ms": 27.0699,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q19",
+      "query": "Find documents addressing restrictions or safeguards when federal agencies acquire AI or semiconductor technology.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205",
+        "2026-21447",
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-21884",
+        "2026-21786",
+        "2026-03065",
+        "2026-23539",
+        "2026-24702"
+      ],
+      "latency_ms": 25.9544,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.3333333333333333
+    },
+    {
+      "method": "tfidf",
+      "id": "q20",
+      "query": "Find documents on AI use in agency adjudication and civil-rights advisory hearings about AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539",
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-25617",
+        "2026-22799",
+        "2026-23539",
+        "2026-21710",
+        "2026-21786"
+      ],
+      "latency_ms": 16.0634,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "tfidf",
+      "id": "q21",
+      "query": "How much rain will fall in Reykjavik tomorrow?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2025-23896",
+        "2026-21943",
+        "2026-19535",
+        "2026-10013",
+        "2025-23298"
+      ],
+      "latency_ms": 29.9584,
+      "returned_any_results": true
+    },
+    {
+      "method": "tfidf",
+      "id": "q22",
+      "query": "What is the balance of my personal checking account right now?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-09095",
+        "2026-21658",
+        "2026-23960",
+        "2026-14327",
+        "2025-23896"
+      ],
+      "latency_ms": 41.2293,
+      "returned_any_results": true
+    },
+    {
+      "method": "tfidf",
+      "id": "q23",
+      "query": "Which numbers will win the next lottery drawing?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-09112",
+        "2026-22047",
+        "2026-11854",
+        "2026-22615",
+        "2026-21420"
+      ],
+      "latency_ms": 26.337,
+      "returned_any_results": true
+    },
+    {
+      "method": "tfidf",
+      "id": "q24",
+      "query": "Which tram should I take from my hotel to the Melbourne zoo this afternoon?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-22112",
+        "2026-03065",
+        "2026-21420",
+        "2026-20078",
+        "2026-21254"
+      ],
+      "latency_ms": 19.306,
+      "returned_any_results": true
+    },
+    {
+      "method": "tfidf",
+      "id": "q25",
+      "query": "What medication did my doctor prescribe at yesterday's appointment?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-21420",
+        "2026-25385",
+        "2025-23896",
+        "2026-22174",
+        "2026-15297"
+      ],
+      "latency_ms": 28.8683,
+      "returned_any_results": true
+    },
+    {
+      "method": "lsa",
+      "id": "q01",
+      "query": "Which NIST request seeks practical input from forensic examiners about evaluating manipulated audio and video evidence?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25733"
+      ],
+      "retrieved_documents": [
+        "2026-25733",
+        "2026-24372",
+        "2026-24969",
+        "2026-22799",
+        "2026-25617"
+      ],
+      "latency_ms": 19.8065,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q02",
+      "query": "Find the Maryland civil rights advisory committee notices about expert testimony on AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-22799",
+        "2026-25617",
+        "2026-21710",
+        "2026-21786",
+        "2026-24677"
+      ],
+      "latency_ms": 20.4901,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q03",
+      "query": "Which Michigan advisory committee is holding hearings on artificial intelligence and civil rights?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21710"
+      ],
+      "retrieved_documents": [
+        "2026-21710",
+        "2026-22799",
+        "2026-25617",
+        "2026-21966",
+        "2026-22112"
+      ],
+      "latency_ms": 10.4798,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q04",
+      "query": "Which federal acquisition draft addresses protection of data handled by large language models?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205"
+      ],
+      "retrieved_documents": [
+        "2026-12205",
+        "2026-18370",
+        "2026-24702",
+        "2026-24372",
+        "2026-21948"
+      ],
+      "latency_ms": 18.0059,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q05",
+      "query": "Where did ACUS request public views on generative tools used by adjudicators and parties in agency proceedings?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539"
+      ],
+      "retrieved_documents": [
+        "2026-23539",
+        "2026-23506",
+        "2026-21723",
+        "2026-21578",
+        "2026-25733"
+      ],
+      "latency_ms": 10.8093,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q06",
+      "query": "Which Commerce rule addresses foreign access to advanced computing through overseas data centers?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23529"
+      ],
+      "retrieved_documents": [
+        "2026-23529",
+        "2026-21786",
+        "2026-18370",
+        "2026-17843",
+        "2026-24107"
+      ],
+      "latency_ms": 20.8726,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q07",
+      "query": "Find the Commerce notice creating a pathway for exporter consortia to pursue particular foreign technology opportunities.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24107"
+      ],
+      "retrieved_documents": [
+        "2026-24107",
+        "2026-17843",
+        "2026-23529",
+        "2026-22615",
+        "2026-23370"
+      ],
+      "latency_ms": 26.3095,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q08",
+      "query": "Which Homeland Security notice concerns removing DeepSeek implementations from civilian agency systems and procurements?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21447"
+      ],
+      "retrieved_documents": [
+        "2026-21447",
+        "2026-17843",
+        "2026-03065",
+        "2026-14539",
+        "2026-09112"
+      ],
+      "latency_ms": 19.8254,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q09",
+      "query": "Which NIH reorganization proposal would establish an office for a chief artificial intelligence officer?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-20891"
+      ],
+      "retrieved_documents": [
+        "2026-20891",
+        "2026-22112",
+        "2026-21948",
+        "2026-21265",
+        "2026-21710"
+      ],
+      "latency_ms": 12.6152,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q10",
+      "query": "Find the Coast Guard collaboration notice on automated target detection in video sensor feeds for search and rescue.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21723"
+      ],
+      "retrieved_documents": [
+        "2026-21723",
+        "2026-00484",
+        "2026-25733",
+        "2026-24372",
+        "2026-23155"
+      ],
+      "latency_ms": 22.1562,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q11",
+      "query": "Which FDA rule classifies a digital cervical cytology imaging system that uses an AI algorithm?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-22593"
+      ],
+      "retrieved_documents": [
+        "2026-22593",
+        "2026-07203",
+        "2026-22739",
+        "2026-15833",
+        "2026-13656"
+      ],
+      "latency_ms": 39.7228,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q12",
+      "query": "Where is the FDIC seeking ideas to improve technology examinations and assessment of emerging cyber risks?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24372"
+      ],
+      "retrieved_documents": [
+        "2026-24372",
+        "2026-24969",
+        "2026-07033",
+        "2026-06963",
+        "2026-21254"
+      ],
+      "latency_ms": 27.6479,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q13",
+      "query": "Which exchange proposed a voluntary listing segment for businesses that build or depend on AI systems?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-24702"
+      ],
+      "retrieved_documents": [
+        "2026-24702",
+        "2026-23650",
+        "2026-21149",
+        "2026-23649",
+        "2026-23427"
+      ],
+      "latency_ms": 34.7486,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q14",
+      "query": "Find the Labor Department information collection about adding super intelligence questions to the American Time Use Survey.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23506"
+      ],
+      "retrieved_documents": [
+        "2026-23506",
+        "2026-23539",
+        "2026-22047",
+        "2026-23155",
+        "2026-24107"
+      ],
+      "latency_ms": 11.2459,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q15",
+      "query": "Which Energy Department notice adds helium to a critical-materials list and discusses semiconductor supply chains?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21884"
+      ],
+      "retrieved_documents": [
+        "2026-21884",
+        "2026-03065",
+        "2026-18370",
+        "2026-21786",
+        "2026-17843"
+      ],
+      "latency_ms": 20.6218,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q16",
+      "query": "Which Treasury proposal concerns notifications and prohibitions for American outbound investments in foreign technologies?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21786"
+      ],
+      "retrieved_documents": [
+        "2026-21786",
+        "2026-24107",
+        "2026-21265",
+        "2026-09915",
+        "2026-21578"
+      ],
+      "latency_ms": 20.7844,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q17",
+      "query": "Find the Postal Service privacy notice creating a customer call-center records system that supports agent analytics.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-21265"
+      ],
+      "retrieved_documents": [
+        "2026-21265",
+        "2026-18366",
+        "2026-09203",
+        "2026-18370",
+        "2026-25395"
+      ],
+      "latency_ms": 25.6757,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q18",
+      "query": "Which FAR proposal would prohibit agency purchases of products and services containing covered semiconductors?",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-03065",
+        "2026-21786",
+        "2026-21447",
+        "2026-17843",
+        "2026-18370"
+      ],
+      "latency_ms": 20.7092,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q19",
+      "query": "Find documents addressing restrictions or safeguards when federal agencies acquire AI or semiconductor technology.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-12205",
+        "2026-21447",
+        "2026-03065"
+      ],
+      "retrieved_documents": [
+        "2026-21884",
+        "2026-03065",
+        "2026-21786",
+        "2026-23539",
+        "2026-23529"
+      ],
+      "latency_ms": 36.4581,
+      "hit_at_5": 1.0,
+      "recall_at_5": 0.3333333333333333,
+      "mrr_at_5": 0.5
+    },
+    {
+      "method": "lsa",
+      "id": "q20",
+      "query": "Find documents on AI use in agency adjudication and civil-rights advisory hearings about AI in voting administration.",
+      "answerability": "answerable",
+      "relevant_documents": [
+        "2026-23539",
+        "2026-25617",
+        "2026-22799"
+      ],
+      "retrieved_documents": [
+        "2026-22799",
+        "2026-25617",
+        "2026-21710",
+        "2026-23539",
+        "2026-21786"
+      ],
+      "latency_ms": 17.4506,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "method": "lsa",
+      "id": "q21",
+      "query": "How much rain will fall in Reykjavik tomorrow?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-21943",
+        "2025-23896",
+        "2026-19535",
+        "2025-23298",
+        "2026-22743"
+      ],
+      "latency_ms": 34.1021,
+      "returned_any_results": true
+    },
+    {
+      "method": "lsa",
+      "id": "q22",
+      "query": "What is the balance of my personal checking account right now?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-21658",
+        "2026-09095",
+        "2026-14679",
+        "2026-23555",
+        "2026-22174"
+      ],
+      "latency_ms": 35.8486,
+      "returned_any_results": true
+    },
+    {
+      "method": "lsa",
+      "id": "q23",
+      "query": "Which numbers will win the next lottery drawing?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-09112",
+        "2026-22615",
+        "2026-22047",
+        "2026-09203",
+        "2026-11854"
+      ],
+      "latency_ms": 34.2617,
+      "returned_any_results": true
+    },
+    {
+      "method": "lsa",
+      "id": "q24",
+      "query": "Which tram should I take from my hotel to the Melbourne zoo this afternoon?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-22112",
+        "2026-03065",
+        "2026-20078",
+        "2026-21420",
+        "2026-21786"
+      ],
+      "latency_ms": 37.2352,
+      "returned_any_results": true
+    },
+    {
+      "method": "lsa",
+      "id": "q25",
+      "query": "What medication did my doctor prescribe at yesterday's appointment?",
+      "answerability": "out_of_scope",
+      "relevant_documents": [],
+      "retrieved_documents": [
+        "2026-25385",
+        "2025-23896",
+        "2026-21943",
+        "2026-21420",
+        "2026-05600"
+      ],
+      "latency_ms": 28.5569,
+      "returned_any_results": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+test_build_timestamp_preserves_collection_timestamp (test_core.DashboardBuildTests.test_build_timestamp_preserves_collection_timestamp) ... ok
+test_local_api_rejects_dashboard_from_another_snapshot (test_core.DashboardBuildTests.test_local_api_rejects_dashboard_from_another_snapshot) ... ok
+test_source_content_cannot_break_out_of_embedded_json (test_core.DashboardBuildTests.test_source_content_cannot_break_out_of_embedded_json) ... ok
+test_failed_search_preserves_last_successful_snapshot (test_core.PipelineTests.test_failed_search_preserves_last_successful_snapshot) ... ok
+test_repeated_ingestion_deduplicates_and_reuses_recent_content (test_core.PipelineTests.test_repeated_ingestion_deduplicates_and_reuses_recent_content) ... ok
+test_unavailable_full_text_is_labeled_metadata_only (test_core.PipelineTests.test_unavailable_full_text_is_labeled_metadata_only) ... ok
+test_empty_corpus_and_duplicates (test_core.RetrievalTests.test_empty_corpus_and_duplicates) ... ok
+test_exported_index_reconstructs_bm25_score (test_core.RetrievalTests.test_exported_index_reconstructs_bm25_score) ... ok
+test_invalid_query_and_limit_fail_explicitly (test_core.RetrievalTests.test_invalid_query_and_limit_fail_explicitly) ... ok
+test_matching_document_ranks_first_for_all_methods (test_core.RetrievalTests.test_matching_document_ranks_first_for_all_methods) ... ok
+test_query_repetition_does_not_change_bm25_score (test_core.RetrievalTests.test_query_repetition_does_not_change_bm25_score) ... ok
+test_title_only_match_does_not_present_unrelated_body_as_evidence (test_core.RetrievalTests.test_title_only_match_does_not_present_unrelated_body_as_evidence) ... ok
+test_unknown_terms_and_stopwords_return_no_arbitrary_document (test_core.RetrievalTests.test_unknown_terms_and_stopwords_return_no_arbitrary_document) ... ok
+test_https_source_allowlist (test_core.SourceHandlingTests.test_https_source_allowlist) ... ok
+test_passages_have_stable_identifiers_and_declared_truncation (test_core.SourceHandlingTests.test_passages_have_stable_identifiers_and_declared_truncation) ... ok
+test_retry_delay_is_bounded (test_core.SourceHandlingTests.test_retry_delay_is_bounded) ... ok
+test_xml_inline_text_and_entity_rejection (test_core.SourceHandlingTests.test_xml_inline_text_and_entity_rejection) ... ok
+test_beyond_cutoff_is_a_miss (test_evaluation.EvaluationMetricsTests.test_beyond_cutoff_is_a_miss) ... ok
+test_duplicates_do_not_inflate_recall (test_evaluation.EvaluationMetricsTests.test_duplicates_do_not_inflate_recall) ... ok
+test_fabricated_supporting_excerpt_is_rejected (test_evaluation.EvaluationMetricsTests.test_fabricated_supporting_excerpt_is_rejected) ... ok
+test_missing_gold_document_is_rejected (test_evaluation.EvaluationMetricsTests.test_missing_gold_document_is_rejected) ... ok
+test_partial_recall_and_rank (test_evaluation.EvaluationMetricsTests.test_partial_recall_and_rank) ... ok
+test_reference_corpus_change_stops_scoring (test_evaluation.EvaluationMetricsTests.test_reference_corpus_change_stops_scoring) ... ok
+test_unanswerable_items_are_not_scored_as_recall (test_evaluation.EvaluationMetricsTests.test_unanswerable_items_are_not_scored_as_recall) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.299s
+
+OK

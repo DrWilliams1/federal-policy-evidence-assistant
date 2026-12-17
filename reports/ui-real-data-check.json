@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "test_type": "jsdom functional check; not visual browser rendering",
+  "corpus_documents": 90,
+  "query": "deepfake forensic evidence",
+  "top_document": "2026-25733",
+  "js_errors": []
+}

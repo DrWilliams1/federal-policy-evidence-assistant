@@ -1,0 +1,8 @@
+{
+  "fixture_version": "pilot-1",
+  "frozen_at": "2026-12-17T22:09:35Z",
+  "queries_sha256": "4194018792e264360669e1d32e03eb82401981301921ec07a5ec48af705b7988",
+  "reference_corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+  "retrieval_scores_inspected_before_freeze": false,
+  "query_count": 25
+}

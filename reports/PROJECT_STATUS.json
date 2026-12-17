@@ -1,0 +1,148 @@
+{
+  "project": "Federal Policy Evidence Assistant",
+  "version": "0.1.0",
+  "prepared_at": "2026-12-17T22:14:18+00:00",
+  "collection": {
+    "documents": 90,
+    "full_text_acquired": 90,
+    "truncated_texts": 40,
+    "text_character_cap": 160000,
+    "lookback_days": 365,
+    "discovery_queries": 3,
+    "candidate_count": 119,
+    "api_source": "https://www.federalregister.gov/api/v1",
+    "first_collection_at": "2026-12-17T22:08:14Z",
+    "last_collection_at": "2026-12-17T22:09:33Z"
+  },
+  "verification": {
+    "unit_tests_passed": 24,
+    "live_collection_runs": 2,
+    "second_run_new_documents": 0,
+    "second_run_changed_documents": 0,
+    "api_checks": {
+      "status": "passed",
+      "checks": [
+        "real BM25 query returns expected source",
+        "zero-overlap TF-IDF query returns no matches",
+        "invalid retrieval method returns HTTP 400",
+        "status matches selected corpus"
+      ],
+      "corpus_sha256": "32993d27fdf402ed4dd1f61da09499e5b8d2f4108c076bd8807b2fd185c0b537"
+    },
+    "dashboard_dom_check": {
+      "status": "passed",
+      "test_type": "jsdom functional check; not visual browser rendering",
+      "corpus_documents": 90,
+      "query": "deepfake forensic evidence",
+      "top_document": "2026-25733",
+      "js_errors": []
+    },
+    "visual_browser_render": {
+      "status": "passed",
+      "checked_at": "2026-12-17T22:36:22+00:00",
+      "method": "CUA Chrome rendering of a local Sites preview; no public deployment",
+      "desktop": {
+        "layout_width_px": 1348,
+        "horizontal_overflow": false,
+        "observed_views": [
+          "Evidence desk",
+          "Retrieval evaluation",
+          "Collection & runs"
+        ]
+      },
+      "mobile": {
+        "frame_width_px": 390,
+        "layout_width_px": 375,
+        "horizontal_overflow": false,
+        "observed_states": [
+          "Evidence desk, filters collapsed",
+          "Evidence desk, filters expanded",
+          "Retrieval evaluation"
+        ]
+      },
+      "observed_interactions": [
+        "Deepfake example search returns Forensic Practices in Deepfake Detection first",
+        "Source terms highlighted in passage",
+        "Mobile filters expand",
+        "View change returns to top",
+        "Per-document Text capped labels visible in mobile accessibility tree"
+      ],
+      "application_console_errors": [],
+      "note": "Browser-extension messages excluded. Responsive Chrome frame review is not a physical-device or cross-browser test. Screenshots were inspected during the session, not retained as deliverable files.",
+      "site_html_sha256": "3648fafb1813c8fe62f8696fbb021f40859bc6c1e79295b0e6a3bea239dcbcb6",
+      "template_sha256": "4df9e9774421e286f950b5dc70e91ba1597bfc07b48245721d0ddaf8a514b6dd"
+    },
+    "workflow_state_checks": "YAML parse, Bash syntax, first data branch write, subsequent update, non-fast-forward rejection verified by reviewer",
+    "dashboard_revision_functional_check": "reports/dashboard-redesign-functional-check.json",
+    "redesign_functional_checks_passed": 12,
+    "bm25_before_after_parity": {
+      "queries": 28,
+      "scored_results": 2187,
+      "max_score_delta": 0,
+      "identical_ids_and_order": true
+    }
+  },
+  "evaluation": {
+    "status": "AI-authored pilot; no independent human relevance validation",
+    "queries": 25,
+    "methods": [
+      {
+        "method": "bm25",
+        "answerable_queries": 20,
+        "out_of_scope_queries": 5,
+        "hit_at_5": 1.0,
+        "recall_at_5": 0.9666666666666667,
+        "mrr_at_5": 0.9666666666666667,
+        "out_of_scope_nonempty_rate": 1.0,
+        "out_of_scope_empty_rate": 0.0,
+        "median_query_latency_ms": 22.0127
+      },
+      {
+        "method": "tfidf",
+        "answerable_queries": 20,
+        "out_of_scope_queries": 5,
+        "hit_at_5": 1.0,
+        "recall_at_5": 0.9666666666666667,
+        "mrr_at_5": 0.9666666666666667,
+        "out_of_scope_nonempty_rate": 1.0,
+        "out_of_scope_empty_rate": 0.0,
+        "median_query_latency_ms": 21.9304
+      },
+      {
+        "method": "lsa",
+        "answerable_queries": 20,
+        "out_of_scope_queries": 5,
+        "hit_at_5": 1.0,
+        "recall_at_5": 0.9666666666666667,
+        "mrr_at_5": 0.975,
+        "out_of_scope_nonempty_rate": 1.0,
+        "out_of_scope_empty_rate": 0.0,
+        "median_query_latency_ms": 20.8726
+      }
+    ],
+    "reference_corpus_sha256": "1f9b15388e267135ffd3958c58633b421baa39a90ed4a82f83a5e3f4c1924077",
+    "queries_sha256": "4194018792e264360669e1d32e03eb82401981301921ec07a5ec48af705b7988"
+  },
+  "publication": {
+    "repository": "DrWilliams1/federal-policy-evidence-assistant",
+    "visibility": "public (proposed)",
+    "repository_created": false,
+    "github_pages_published": false,
+    "daily_schedule_active": false,
+    "configured_daily_schedule_utc": "14:17",
+    "status": "Awaiting explicit publication approval after automatic approval review rejected repository creation",
+    "requested_approval": "Create this public repository, publish its GitHub Pages dashboard, and enable the daily refresh"
+  },
+  "cost": {
+    "paid_model_api_calls": 0,
+    "data_api_key_required": false,
+    "target_recurring_service_cost_usd": 0
+  },
+  "dashboard_revision": {
+    "design": "Editorial policy evidence desk",
+    "revised_at": "2026-12-17T22:36:22+00:00",
+    "publication_state": "User design review before approval",
+    "source_corpus_changed": false,
+    "benchmark_changed": false
+  }
+}

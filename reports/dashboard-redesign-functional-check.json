@@ -1,0 +1,317 @@
+{
+  "status": "passed",
+  "test_type": "jsdom functional regression check; not visual browser rendering",
+  "checked_at_utc": "2026-12-17T22:36:19.679Z",
+  "environment": {
+    "node": "v24.24.0",
+    "jsdom": "31.3.0",
+    "network_requests": 0,
+    "new_dependencies_installed": false,
+    "scroll_behavior": "window.scrollTo stub records calls; actual viewport scrolling is verified separately in browser QA"
+  },
+  "inputs": {
+    "built_page": "site/index.html",
+    "built_page_sha256": "3648fafb1813c8fe62f8696fbb021f40859bc6c1e79295b0e6a3bea239dcbcb6",
+    "template": "web/template.html",
+    "template_sha256": "4df9e9774421e286f950b5dc70e91ba1597bfc07b48245721d0ddaf8a514b6dd",
+    "embedded_data_sha256": "2140647ea538b4efcc72b9f55f99a681675e192c8f7571c79db9c99a04d3e08b",
+    "baseline_template_commit": "ff8e6051ef74415dd456610a12275247b29ed24f",
+    "baseline_template_sha256": "51f376149b324029954e29c0477658ab5655e88e3a442a882320b929d0dbbc41",
+    "collection_corpus_sha256": "32993d27fdf402ed4dd1f61da09499e5b8d2f4108c076bd8807b2fd185c0b537"
+  },
+  "summary": {
+    "checks": 12,
+    "passed": 12,
+    "failed": 0,
+    "corpus_documents": 90
+  },
+  "checks": [
+    {
+      "name": "embedded_collection_and_initial_render",
+      "status": "passed",
+      "evidence": {
+        "embedded_documents": 90,
+        "displayed_collection_count": 90,
+        "initial_rows": 12,
+        "newest_document": "2026-25733",
+        "collection_at": "2026-12-17T22:09:33Z"
+      }
+    },
+    {
+      "name": "default_browse_source_abstract",
+      "status": "passed",
+      "evidence": {
+        "document": "2026-25733",
+        "label": "Source abstract",
+        "verbatim_source_abstract": true
+      }
+    },
+    {
+      "name": "deepfake_example_source_passage_and_highlights",
+      "status": "passed",
+      "evidence": {
+        "query": "deepfake forensic evidence",
+        "matched_documents": 50,
+        "first_document": "2026-25733",
+        "title": "Forensic Practices in Deepfake Detection",
+        "passage_is_verbatim": true,
+        "highlighted_terms": [
+          "forensic"
+        ],
+        "source_links": 2
+      }
+    },
+    {
+      "name": "document_type_filter",
+      "status": "passed",
+      "evidence": {
+        "type": "Proposed Rule",
+        "matched_documents": 24,
+        "displayed_rows": 12,
+        "all_displayed_types_match": true
+      }
+    },
+    {
+      "name": "sort_order_and_subtitle",
+      "status": "passed",
+      "evidence": {
+        "cases_checked": 6,
+        "cases": [
+          {
+            "query": "(browse)",
+            "sort": "relevance",
+            "first_document": "2026-25733",
+            "subtitle": "The collected record · newest publications first"
+          },
+          {
+            "query": "(browse)",
+            "sort": "newest",
+            "first_document": "2026-25733",
+            "subtitle": "The collected record · newest publications first"
+          },
+          {
+            "query": "(browse)",
+            "sort": "oldest",
+            "first_document": "2025-23298",
+            "subtitle": "The collected record · oldest publications first"
+          },
+          {
+            "query": "deepfake forensic evidence",
+            "sort": "relevance",
+            "first_document": "2026-25733",
+            "subtitle": "Candidate source evidence · ranked by relevance"
+          },
+          {
+            "query": "deepfake forensic evidence",
+            "sort": "newest",
+            "first_document": "2026-25733",
+            "subtitle": "Candidate source evidence · newest publications first"
+          },
+          {
+            "query": "deepfake forensic evidence",
+            "sort": "oldest",
+            "first_document": "2025-23298",
+            "subtitle": "Candidate source evidence · oldest publications first"
+          }
+        ]
+      }
+    },
+    {
+      "name": "invalid_date_range_and_reset",
+      "status": "passed",
+      "evidence": {
+        "inverted_range_heading": "Check the date range",
+        "empty_export_disabled": true,
+        "reset_documents": 90,
+        "reset_rows": 12
+      }
+    },
+    {
+      "name": "unmatched_query_empty_state",
+      "status": "passed",
+      "evidence": {
+        "headline": "No matching documents",
+        "restored_documents": 90
+      }
+    },
+    {
+      "name": "evaluation_table_and_view_navigation",
+      "status": "passed",
+      "evidence": {
+        "method_rows": 3,
+        "displayed_values": [
+          [
+            "BM25Keyword ranking · dashboard default",
+            "100%",
+            "96.7%",
+            "0.967",
+            "0%"
+          ],
+          [
+            "TF-IDFTerm-weighted similarity",
+            "100%",
+            "96.7%",
+            "0.967",
+            "0%"
+          ],
+          [
+            "LSALatent semantic analysis",
+            "100%",
+            "96.7%",
+            "0.975",
+            "0%"
+          ]
+        ],
+        "out_of_scope_limitation_present": true,
+        "view_change_scroll_reset_called": true,
+        "repeated_tab_click_does_not_reset": true
+      }
+    },
+    {
+      "name": "recorded_collection_runs",
+      "status": "passed",
+      "evidence": {
+        "recorded_runs": 2,
+        "statuses": [
+          "Success",
+          "Success"
+        ],
+        "timestamps": [
+          "Dec 17, 2026, 10:09 PM UTC",
+          "Dec 17, 2026, 10:08 PM UTC"
+        ],
+        "schedule_caveat_present": true
+      }
+    },
+    {
+      "name": "load_more_and_capped_text_labels",
+      "status": "passed",
+      "evidence": {
+        "row_counts": [
+          12,
+          24,
+          36,
+          48,
+          60,
+          72,
+          84,
+          90
+        ],
+        "final_unique_documents": 90,
+        "final_load_button_hidden": true,
+        "capped_record_labels_in_dom": 40,
+        "visibility_note": "DOM labels verified; responsive visibility is part of separate browser visual QA."
+      }
+    },
+    {
+      "name": "before_after_bm25_result_and_score_parity",
+      "status": "passed",
+      "evidence": {
+        "baseline_commit": "ff8e6051ef74415dd456610a12275247b29ed24f",
+        "same_embedded_json": true,
+        "queries_compared": 28,
+        "stored_pilot_query_texts": 25,
+        "example_query_texts": 3,
+        "scored_results_compared": 2187,
+        "exact_document_order_equal": true,
+        "exact_scores_equal": true,
+        "maximum_absolute_score_delta": 0,
+        "current_result_sha256": "017734a2b5c0b5e57e3b1e2a233346bc470e6571347af165fb7eb2660a3654c9",
+        "baseline_result_sha256": "017734a2b5c0b5e57e3b1e2a233346bc470e6571347af165fb7eb2660a3654c9",
+        "examples": [
+          {
+            "query": "deepfake forensic evidence",
+            "result_count": 50,
+            "top_five": [
+              {
+                "document_number": "2026-25733",
+                "score": 17.62916356023604
+              },
+              {
+                "document_number": "2026-23539",
+                "score": 8.420573166441491
+              },
+              {
+                "document_number": "2026-12205",
+                "score": 4.684328948961276
+              },
+              {
+                "document_number": "2026-15297",
+                "score": 4.578832103664422
+              },
+              {
+                "document_number": "2026-24702",
+                "score": 3.7653536813487274
+              }
+            ]
+          },
+          {
+            "query": "procurement",
+            "result_count": 22,
+            "top_five": [
+              {
+                "document_number": "2026-18370",
+                "score": 3.248953515568822
+              },
+              {
+                "document_number": "2026-00484",
+                "score": 3.1918793283119653
+              },
+              {
+                "document_number": "2026-03065",
+                "score": 3.1766000547291307
+              },
+              {
+                "document_number": "2026-17843",
+                "score": 2.956126856234212
+              },
+              {
+                "document_number": "2026-15297",
+                "score": 2.8823272532533513
+              }
+            ]
+          },
+          {
+            "query": "automated decision",
+            "result_count": 66,
+            "top_five": [
+              {
+                "document_number": "2026-12205",
+                "score": 3.2168540447284744
+              },
+              {
+                "document_number": "2026-21723",
+                "score": 3.171119632308101
+              },
+              {
+                "document_number": "2026-05600",
+                "score": 3.133535425700008
+              },
+              {
+                "document_number": "2026-21943",
+                "score": 3.1289290173094226
+              },
+              {
+                "document_number": "2026-20890",
+                "score": 3.0181627147598826
+              }
+            ]
+          }
+        ],
+        "scope": "Functional before/after API parity using existing query texts; no benchmark metrics recomputed and no relevance judgments changed."
+      }
+    },
+    {
+      "name": "no_javascript_runtime_errors",
+      "status": "passed",
+      "evidence": {
+        "current_errors": [],
+        "baseline_errors": []
+      }
+    }
+  ],
+  "limitations": [
+    "No browser layout, responsive appearance, color contrast, screen-reader output, or actual scroll-position assertions are made by jsdom.",
+    "This checks dashboard behavior against the saved collection. It does not reacquire sources, rerun the evaluation benchmark, or establish legal applicability."
+  ]
+}
