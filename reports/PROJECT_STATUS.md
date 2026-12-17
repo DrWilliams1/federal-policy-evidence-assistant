@@ -1,12 +1,12 @@
-# Federal Policy Evidence Assistant — working version and dashboard redesign
+# Federal Policy Evidence Assistant — published dashboard and execution report
 
 Prepared for Joe B. Williams • December 17, 2026
 
 ## Outcome
 
-The first version is built and tested. It fetched real Federal Register data, created a searchable source-linked dashboard, exposed a local read-only search API, and completed a frozen retrieval pilot. Public GitHub creation and daily activation await explicit approval.
+The redesigned dashboard is public at **[Federal Policy Evidence Assistant](https://drwilliams1.github.io/federal-policy-evidence-assistant/)**, with its source in **[DrWilliams1/federal-policy-evidence-assistant](https://github.com/DrWilliams1/federal-policy-evidence-assistant)**. The first cloud refresh and GitHub Pages deployment completed successfully. The published snapshot contains **120 Federal Register documents**; the separate, frozen retrieval pilot remains based on 90 documents and 25 questions.
 
-The application requires no paid language-model API and no Federal Register API key. Its proposed public deployment uses standard GitHub Actions and GitHub Pages within free-service limits.
+The application requires no paid language-model API and no Federal Register API key. Its public deployment uses standard GitHub Actions and GitHub Pages within free-service limits.
 
 ## What is delivered
 
@@ -17,7 +17,7 @@ The application requires no paid language-model API and no Federal Register API 
 - A fixed real-source evaluation corpus, 25 source-annotated queries, per-query results, and a human-review worksheet.
 - CI and daily refresh/deployment workflows, deployment instructions, operational notes, and an explicit roadmap.
 
-## Live data and actual execution
+## Initial local collection and execution
 
 | Item | Verified result |
 | --- | --- |
@@ -38,6 +38,28 @@ The application requires no paid language-model API and no Federal Register API 
 The searches focus on artificial intelligence, automated decisions, and AI procurement. The system deliberately records that these are discovery-query memberships, not learned classifications. A match can be incidental to a document's main purpose. Results are sampled from the newest page of each search, with topic-balanced selection; this is not an exhaustive index.
 
 The 40 long-text caps matter: relevant material near the end of those sources may be absent from the retained collection. The original source and official PDF remain linked. The data represent actual retrieved documents, not synthetic case records. Unit tests use explicitly synthetic records to exercise controlled failure cases.
+
+## First published cloud run
+
+The [first refresh and deployment](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180349321) ran manually through the permanent daily workflow on the approved main-branch source. Both the collection/build job and the Pages deployment job succeeded. The pipeline's successful source collection time is **2026-12-17 23:12:22 UTC**; deployment completed by **23:13:04 UTC**.
+
+| Item | Verified cloud result |
+| --- | --- |
+| Unique collected documents | 120 |
+| Source bodies fetched | 120 of 120 |
+| Metadata-only records | 0 |
+| Long texts capped at 160,000 normalized characters | 49 |
+| Discovery searches | 3 |
+| Distinct downloaded candidates | 128 |
+| API requests | 123 |
+| Collection window | December 17, 2025 through December 17, 2026 |
+| State persistence | Dedicated data branch updated successfully |
+| Completed cloud collection runs at publication | 1, manually triggered |
+| Successful scheduled runs observed at publication | 0; cron enabled for future runs |
+
+The public page was opened in Chrome. The **deepfake forensic evidence** example returned 63 candidate matches, with **Forensic Practices in Deepfake Detection (2026-25733)** first. The evaluation and collection-history views displayed their expected content. No application-origin console errors were observed; browser-extension messages were excluded. The dashboard identifies the frozen pilot as 90 documents and 25 questions, separately from the refreshed 120-document collection.
+
+The first and last publication dates visible in the dashboard describe the retained records; they need not equal the API search-window boundaries. Source-body acquisition does not mean that all source text is retained: the 49 capped records remain labeled and link to the original source.
 
 ## Retrieval experiment
 
@@ -65,7 +87,7 @@ Four local HTTP API checks passed against the real corpus: an expected deepfake 
 
 The real-data dashboard passed its initial DOM-based functional check with no JavaScript errors and the expected source ranked first. The redesigned dashboard was then visually inspected in Chrome through a local managed preview at a desktop layout width of 1,348 pixels and inside a 390-pixel phone-width frame. The phone layout was checked with filters collapsed and expanded, and no page-level horizontal overflow remained. Evidence search, source highlights, evaluation display, collection history, and navigation back to the top were observed. No application-origin console errors were recorded. This was responsive browser review, not testing on a physical phone or across all browser engines. Focused redesign regression evidence is saved in dashboard-redesign-functional-check.json; visual observations are saved in dashboard-redesign-visual-check.json. All 24 existing unit tests also passed after the revision. The focused interface check passed all 12 checks. Before/after BM25 comparison produced identical result identifiers, order, and scores across 28 queries and 2,187 scored results; the maximum score difference was zero.
 
-The workflow review checked YAML and embedded shell syntax and simulated initial data-branch creation, a later fast-forward update, and rejection of a conflicting external branch change. Remote GitHub execution has not occurred.
+The workflow review checked YAML and embedded shell syntax and simulated initial data-branch creation, a later fast-forward update, and rejection of a conflicting external branch change. Remote execution is now verified: the [validation run](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180303787) passed, and the [first refresh/deployment](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180349321) passed. The public source tree before the publication-report update matched all 43 approved files exactly, including their Git blob hashes and modes; the temporary import workflow was removed.
 
 ## Dashboard design revision
 
@@ -73,33 +95,31 @@ The dashboard now uses an editorial research-desk presentation: deep navy naviga
 
 Phone layouts use a horizontal masthead, full-width headings, and collapsible filters. Source abstracts are preferred when browsing without a query and labeled as such; queried evidence still uses the same passage selection and BM25 ranking. The sort description now follows the actual selected order, tab changes return to the top, and per-document text-cap labels remain visible on small screens.
 
-The source corpus, frozen relevance judgments, retrieval algorithm, and benchmark scores were not changed by the visual revision. The redesign adds no external font, script, analytics, model API, or hosting dependency. Publication remains pending the user's design review and explicit approval.
+The source corpus, frozen relevance judgments, retrieval algorithm, and benchmark scores were not changed by the visual revision. The redesign adds no external font, script, analytics, model API, or hosting dependency. The user approved the redesigned dashboard, and that approved design is now publicly deployed.
 
 ## Automation and publication status
 
-The daily workflow is configured for **14:17 UTC** — **9:17 a.m. Eastern Standard Time / 10:17 a.m. Eastern Daylight Time**. It validates the frozen pilot, restores compact prior state, retrieves live data, builds the dashboard, saves state to a dedicated data branch, and deploys through GitHub Pages.
+The daily workflow is enabled and configured for **14:17 UTC** — **9:17 a.m. Eastern Standard Time / 10:17 a.m. Eastern Daylight Time**. It validates the frozen pilot, restores compact prior state, retrieves live data, builds the dashboard, saves state to a dedicated data branch, and deploys through GitHub Pages.
 
 A failed collection does not silently substitute seed data or publish a stale rebuild as a successful refresh. Source collection times and dashboard build times are distinct. The local API freezes its HTML and search index on the same corpus and must be restarted after a refresh/rebuild.
 
-**No public repository has been created, no GitHub Pages site has been published, and no remote daily schedule has been activated.** Automatic approval review rejected the attempted repository-creation click because the user had not explicitly approved the exact public name and visibility.
+**Publication is complete.** The repository is public, Pages is configured for GitHub Actions, the first live site is verified, and the permanent refresh workflow reports **active**. [Open the live dashboard](https://drwilliams1.github.io/federal-policy-evidence-assistant/) or [inspect the workflow](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/workflows/refresh.yml).
 
-The prepared publication target is **DrWilliams1/federal-policy-evidence-assistant**, **public**. The remaining approval should cover creating that repository, publishing its dashboard on GitHub Pages, and enabling the daily refresh. The signed-in GitHub setup page is preserved with the project name and description entered.
+The first successful deployment was manually triggered. The daily cron is enabled; a scheduled event has not yet been observed. GitHub scheduling is best-effort, so 14:17 UTC is the configured time rather than an exact delivery guarantee.
 
-A week of operational reliability remains a future observation. Two successful local collections and a configured daily workflow do not establish seven successful scheduled runs.
+A week of operational reliability remains a future observation. Two successful local collections and one successful cloud refresh do not establish seven successful scheduled runs.
 
 ## Use the project now
 
-Open the standalone HTML file to inspect the saved snapshot without installing anything. To reproduce the experiment or run the API, extract the project ZIP, install Python 3.11 or later, and follow the README. The initial run used Python 3.12 with dependencies pinned in requirements-lock.txt.
+[Open the public dashboard](https://drwilliams1.github.io/federal-policy-evidence-assistant/) for the latest successful published snapshot. The updated standalone HTML and project ZIP also contain the first published 120-document snapshot and can be inspected without an online service. The frozen 90-document corpus remains unchanged for evaluation. To reproduce the experiment or run the API, extract the project ZIP, install Python 3.11 or later, and follow the README. The initial run used Python 3.12 with dependencies pinned in requirements-lock.txt.
 
 The project includes a frozen corpus for offline reproduction. A deliberate refresh command collects current data. The runtime search does not read gold evaluation labels.
 
-## Next steps after approval
+## Operational follow-up
 
-1. Create the proposed public repository and commit the reviewed project.
-2. Set GitHub Pages to use GitHub Actions.
-3. Run CI and trigger the first live refresh/deployment manually.
-4. Verify the public dashboard and the scheduled workflow state.
-5. Observe seven actual daily runs and review the relevance judgments independently.
+1. Observe seven actual daily runs before making a week-long reliability claim.
+2. Review the frozen relevance judgments independently using the included human-review worksheet.
+3. Check collection freshness and workflow failures through the public run history and GitHub Actions records.
 
 ## Official source and platform references
 
