@@ -1,0 +1,136 @@
+name: Refresh policy evidence and publish dashboard
+
+on:
+  schedule:
+    # UTC: 09:17 EST / 10:17 EDT. A best-effort daily batch, not a real-time SLA.
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+
+# State updates and Pages releases must never overlap. A running job completes.
+concurrency:
+  group: policy-refresh-and-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    # Manual runs also use the default branch's reviewed code.
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: read
+    defaults:
+      run:
+        working-directory: source
+        shell: bash
+    env:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7.0.1
+        with:
+          path: source
+          # Needed only for the later fast-forward push to the dedicated data branch.
+          persist-credentials: true
+
+      - name: Check that Pages is configured
+        uses: actions/configure-pages@v6.0.0
+        with:
+          # Repository Settings > Pages > Source must be GitHub Actions.
+          enablement: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install project
+        run: python -m pip install -c requirements-lock.txt -e .
+
+      - name: Validate code and frozen evaluation corpus
+        run: |
+          python -m unittest discover -s tests -v
+          python -m federal_policy evaluate --data data/seed/documents.json --output reports/evaluation
+
+      - name: Restore last successful state
+        run: |
+          set -euo pipefail
+          policy_state_dir="$GITHUB_WORKSPACE/policy-state"
+          git ls-remote --heads origin refs/heads/data > "$RUNNER_TEMP/policy-data-ref.txt"
+          if test -s "$RUNNER_TEMP/policy-data-ref.txt"; then
+            git fetch --no-tags --depth=1 origin refs/heads/data
+            git worktree add --detach "$policy_state_dir" FETCH_HEAD
+          else
+            git worktree add --detach "$policy_state_dir" HEAD
+            git -C "$policy_state_dir" switch --orphan data
+          fi
+          for policy_state_file in data/documents.json data/state.json reports/run-history.json; do
+            if test -f "$policy_state_dir/$policy_state_file"; then
+              mkdir -p "$(dirname "$policy_state_file")"
+              cp "$policy_state_dir/$policy_state_file" "$policy_state_file"
+            fi
+          done
+
+      - name: Refresh from the Federal Register API
+        # This must exit nonzero if refresh fails. There is deliberately no seed fallback.
+        run: python -m federal_policy refresh --lookback-days 365 --max-documents 120 --output data
+
+      - name: Build fresh dashboard
+        run: python -m federal_policy build --data data/documents.json --output site
+
+      - name: Retain run evidence
+        if: always()
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: policy-refresh-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            source/reports/
+            source/data/state.json
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: source/site
+          retention-days: 1
+
+      - name: Persist compact successful state
+        run: |
+          set -euo pipefail
+          policy_state_dir="$GITHUB_WORKSPACE/policy-state"
+          for policy_state_file in data/documents.json data/state.json reports/run-history.json; do
+            if test -f "$policy_state_file"; then
+              mkdir -p "$policy_state_dir/$(dirname "$policy_state_file")"
+              cp "$policy_state_file" "$policy_state_dir/$policy_state_file"
+              git -C "$policy_state_dir" add -- "$policy_state_file"
+            fi
+          done
+          git -C "$policy_state_dir" config user.name "github-actions[bot]"
+          git -C "$policy_state_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git -C "$policy_state_dir" diff --cached --quiet; then
+            git -C "$policy_state_dir" commit -m "Refresh public policy evidence (run $GITHUB_RUN_ID)"
+            # No force push: a concurrent external edit causes an explicit failure.
+            git -C "$policy_state_dir" push origin HEAD:refs/heads/data
+          fi
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy the successful build
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
+

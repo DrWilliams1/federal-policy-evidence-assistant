@@ -1,0 +1,55 @@
+name: Validate policy evidence assistant
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: policy-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install project
+        run: python -m pip install -c requirements-lock.txt -e .
+
+      - name: Run offline unit and integration checks
+        run: python -m unittest discover -s tests -v
+
+      - name: Evaluate the frozen corpus
+        run: python -m federal_policy evaluate --data data/seed/documents.json --output reports/evaluation
+
+      - name: Build a dashboard from the frozen corpus
+        run: python -m federal_policy build --data data/seed/documents.json --output site
+
+      - name: Retain evaluation and preview
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: policy-validation-${{ github.run_id }}
+          path: |
+            reports/evaluation/
+            site/
+          if-no-files-found: error
+          retention-days: 7
+
