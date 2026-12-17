@@ -1,5 +1,7 @@
 # Federal Policy Evidence Assistant
 
+**[Open the live dashboard](https://drwilliams1.github.io/federal-policy-evidence-assistant/)** · [Daily refresh workflow](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/workflows/refresh.yml)
+
 A working public-data engineering project by **Joe B. Williams**. It collects Federal Register documents, preserves source evidence, searches a dated collection, and compares three retrieval methods on a reproducible pilot.
 
 **Research question:** How reliably can a small, automatically refreshed system retrieve source material about AI governance, automated decisions, and AI procurement?
@@ -25,6 +27,8 @@ The dashboard uses an editorial policy-research layout with navy navigation, lar
 The initial collection was retrieved from the live Federal Register API on **December 17, 2026**. It contains **90 unique documents**. Source body text was successfully retrieved for all 90; **40 long documents were capped at 160,000 normalized characters**. The dashboard and metadata identify this limitation. The collection is a bounded sample, not an exhaustive policy index.
 
 The three source searches returned 321, 5, and 39 matches respectively within the configured year. The first page of each query supplied 119 distinct candidates; topic-balanced selection retained 90. Matching a discovery query is not a judgment that a document principally concerns AI.
+
+The first published cloud run completed successfully and collected **120 documents**, with source bodies fetched for all 120 and 49 retained texts capped. This refreshed collection is separate from the unchanged 90-document evaluation corpus. [Verified first deployment](https://github.com/DrWilliams1/federal-policy-evidence-assistant/actions/runs/50180349321).
 
 See [the run report](reports/PROJECT_STATUS.md) for measured results and activation status, [the evaluation design](evaluation/README.md), and [the frozen retrieval report](reports/BASELINE_EVALUATION.md).
 
@@ -95,9 +99,9 @@ An out-of-scope question can still return lexical matches. The application retur
 
 ## Daily operation and cost
 
-The refresh workflow is configured for **14:17 UTC daily** (09:17 EST / 10:17 EDT). It retrieves current data, checks the frozen benchmark, generates the dashboard, preserves compact state on the `data` branch, and deploys to GitHub Pages. It also supports a manual run.
+The refresh workflow is enabled and configured for **14:17 UTC daily** (09:17 EST / 10:17 EDT). It retrieves current data, checks the frozen benchmark, generates the dashboard, preserves compact state on the `data` branch, and deploys to GitHub Pages. It also supports a manual run.
 
-The first run needs Pages configured to **GitHub Actions**. Follow [deployment](docs/DEPLOYMENT.md) and [operations](docs/OPERATIONS.md). Workflow files alone do not establish that a schedule is active; the run report distinguishes configuration from verified remote execution.
+This repository uses **GitHub Actions** as its Pages source. The first manual refresh and deployment passed, and the daily workflow is active. Follow [deployment](docs/DEPLOYMENT.md) when reproducing the setup and [operations](docs/OPERATIONS.md) for maintenance. The run report distinguishes the completed manual run from future scheduled runs.
 
 The intended cost is **$0 in recurring service charges for a modest public portfolio project**, using the keyless public API, standard public-repository Actions runners, and GitHub Pages within applicable limits. There is no LLM billing path in this implementation. A local run consumes local computing resources. Source/provider availability and free-service terms can change.
 
