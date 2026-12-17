@@ -1,0 +1,56 @@
+name: Import approved project bundle
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: initial-policy-project-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - name: Verify and import approved files
+        shell: bash
+        run: |
+          python3 - <<'PYIMPORT'
+          import hashlib, json, pathlib, subprocess, tempfile, zipfile
+          root = pathlib.Path.cwd()
+          archive = root / "policy-source-bundle.zip"
+          expected = "ca68ad2370497f77a14c2ba34b8de4f6b6af54221e92d4741ad0dbb6048bc9dc"
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == expected, "Archive hash mismatch"
+          with zipfile.ZipFile(archive) as z:
+              manifest = json.loads(z.read("_approved-manifest.json"))
+              assert len(manifest) == 41
+              assert len(z.namelist()) == 42
+              assert set(z.namelist()) == set(manifest) | {"_approved-manifest.json"}
+              for name, expected_hash in manifest.items():
+                  path = pathlib.PurePosixPath(name)
+                  assert not path.is_absolute() and ".." not in path.parts
+                  assert path.parts[0] not in {".git", ".github"}
+                  data = z.read(name)
+                  assert hashlib.sha256(data).hexdigest() == expected_hash, name
+                  destination = root / name
+                  destination.parent.mkdir(parents=True, exist_ok=True)
+                  destination.write_bytes(data)
+          # Remove only the known bootstrap copy; the approved source lives in data/seed.
+          bootstrap = root / "documents.json"
+          if bootstrap.exists():
+              assert hashlib.sha256(bootstrap.read_bytes()).hexdigest() == manifest["data/seed/documents.json"]
+              bootstrap.unlink()
+          archive.unlink()
+          subprocess.run(["git", "add", "--"] + sorted(manifest) + ["documents.json", "policy-source-bundle.zip"], check=True)
+          subprocess.run(["git", "diff", "--cached", "--stat"], check=True)
+          subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
+          subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
+          subprocess.run(["git", "commit", "-m", "Import exact approved project files"], check=True)
+          subprocess.run(["git", "push", "origin", "HEAD:refs/heads/main"], check=True)
+          print("Imported", len(manifest), "approved files; workflow files were not modified.")
+          PYIMPORT
