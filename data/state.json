@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_success_at": "2026-12-19T18:27:32Z",
-  "run_id": "20261219T182729Z-3c596308",
-  "corpus_sha256": "830328d4ed2c1596521702ee2b3e4d83b000685e9ced00c41af7c6b4c34c7431",
-  "as_of": "2026-12-19",
+  "last_success_at": "2026-12-20T18:23:55Z",
+  "run_id": "20261220T182354Z-f44f75bd",
+  "corpus_sha256": "59f8238c022ad3d7833998dbccdcaa37f5a62af58bcf4a0220a0d6d6f9e05e5a",
+  "as_of": "2026-12-20",
   "document_count": 120
 }
