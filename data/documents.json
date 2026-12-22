@@ -2,13 +2,13 @@
   "meta": {
     "project_title": "Federal Policy Evidence Assistant",
     "schema_version": 1,
-    "generated_at": "2026-12-21T22:05:28Z",
-    "last_success_at": "2026-12-21T22:05:28Z",
+    "generated_at": "2026-12-22T20:26:33Z",
+    "last_success_at": "2026-12-22T20:26:33Z",
     "mode": "live_api_snapshot",
-    "run_id": "20261221T220527Z-461d1303",
-    "as_of": "2026-12-21",
+    "run_id": "20261222T202632Z-a1c9b570",
+    "as_of": "2026-12-22",
     "lookback_days": 365,
-    "window_start": "2025-12-21",
+    "window_start": "2025-12-22",
     "document_count": 120,
     "source": "Federal Register API",
     "retrieval_method": "BM25 baseline",
@@ -296,7 +296,7 @@
       {
         "topic": "ai_governance",
         "query": "\"artificial intelligence\"",
-        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-21&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-21&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-22&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-22&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
         "reported_matches": 322,
         "downloaded_candidates": 100,
         "truncated": true
@@ -304,7 +304,7 @@
       {
         "topic": "automated_decisions",
         "query": "\"automated decision\"",
-        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22automated+decision%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-21&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-21&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22automated+decision%22&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-22&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-22&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
         "reported_matches": 5,
         "downloaded_candidates": 5,
         "truncated": false
@@ -312,7 +312,7 @@
       {
         "topic": "ai_procurement",
         "query": "\"artificial intelligence\" AND (procurement OR acquisition)",
-        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22+AND+%28procurement+OR+acquisition%29&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-21&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-21&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
+        "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=100&order=newest&conditions%5Bterm%5D=%22artificial+intelligence%22+AND+%28procurement+OR+acquisition%29&conditions%5Bpublication_date%5D%5Bgte%5D=2025-12-22&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-22&fields%5B%5D=document_number&fields%5B%5D=title&fields%5B%5D=abstract&fields%5B%5D=publication_date&fields%5B%5D=type&fields%5B%5D=agencies&fields%5B%5D=html_url&fields%5B%5D=pdf_url&fields%5B%5D=full_text_xml_url&fields%5B%5D=body_html_url&fields%5B%5D=raw_text_url&fields%5B%5D=effective_on&fields%5B%5D=comments_close_on&fields%5B%5D=action&fields%5B%5D=dates&fields%5B%5D=docket_ids&fields%5B%5D=regulation_id_numbers",
         "reported_matches": 38,
         "downloaded_candidates": 38,
         "truncated": false
@@ -327,10 +327,10 @@
       "metadata_only_documents": 0,
       "truncated_documents": 49
     },
-    "new_documents": 2,
+    "new_documents": 0,
     "changed_documents": 0,
-    "corpus_sha256": "6cc6a79b28e471013945fc33ab7bb7c54e0f29cfacbd2f023e6bf2ea476536f8",
-    "api_requests": 5,
+    "corpus_sha256": "1e96241503705ecf22e4683bf07d1cbf337eb5f2a9d9073fad9d05b91e8fa56a",
+    "api_requests": 3,
     "warnings": [],
     "legal_status": "Research aid. Verify against the linked official PDF. Publication type is not a legal applicability decision."
   },
@@ -461,7 +461,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-21T22:05:27Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c325d8b71cfc9337f8679f446a0802e5977400c6b31acc3213065a2d53096042",
       "updated": false
     },
@@ -1987,7 +1987,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-21T22:05:27Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "06bc74f3a3e882eb023ae40c3cbe814142bb1ea5b53584bcd3d1189387cb5828",
       "updated": false
     },
@@ -2210,7 +2210,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "45d678df1407fe2b0680359122ad297d4f222bb9e285b8f7d0852cc374770ff3",
       "updated": false
     },
@@ -2324,7 +2324,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "8bce8ae9fb24a83e05bec6698500a7e8013624447d249bd4f57cae50033cb62b",
       "updated": false
     },
@@ -3053,7 +3053,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "97754dba206cc43bf29f20865a0630d05c8a4e436d1186a4b79de5b0b143392a",
       "updated": false
     },
@@ -4570,7 +4570,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "45e5cd710cac06bc48938bb35bc3a4606ebbe4769275d3a3a951cb43861b4c54",
       "updated": false
     },
@@ -4756,7 +4756,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "796a49283b96a8ecb13a286c412009b7bd41a0573a05f358180fc2a736683852",
       "updated": false
     },
@@ -6399,7 +6399,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "62edec209158ba952954dafb707d5cb4d8e50130b1785be5a336f36bc0b7f8f2",
       "updated": false
     },
@@ -7513,7 +7513,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c7e8ed56aa08eb8faead7031480743ab2bdd80170ab5437ad56611991503b9b7",
       "updated": false
     },
@@ -9334,7 +9334,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "560397fe458683b226b3d5274cd16c0b8f46b613e67be2de0fd367368d94ed2f",
       "updated": false
     },
@@ -10452,7 +10452,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "6487eca88673ed43c8da684ea06cc7c3705eb5e35280f2542438d7b81014db9e",
       "updated": false
     },
@@ -11395,7 +11395,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d87aed605416d94d6c2509eaa73084d74cd7fbb19d751027e025ec5d18f7508e",
       "updated": false
     },
@@ -12568,7 +12568,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "e69c46d105ddb6a9d858ec8c842ecc37bfc600cf4f7824a6b18eaeb2e37678f3",
       "updated": false
     },
@@ -12670,7 +12670,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "b6dd605c3ce857079aee675b34a974513712b8416715f9424e07ca7fd2e908f1",
       "updated": false
     },
@@ -13062,7 +13062,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "7fae0fc5abedee39ba73a89e3aa4906b3b250c253e1bbd53759920ed741e6616",
       "updated": false
     },
@@ -13200,7 +13200,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "b231a85394d5250afafb9b733da0a94f4deed762156c134796e9288046d12b65",
       "updated": false
     },
@@ -13481,7 +13481,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d52bcc9b252ffeb65ff0a74894651a71c120b4d168ff163a6afb942c37a4c901",
       "updated": false
     },
@@ -14725,7 +14725,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "ef8cb7696718daaf052cd88193d16c25041fc2aade3bd3a2583b6acf2cf367d4",
       "updated": false
     },
@@ -15993,7 +15993,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "6ffe668c9d64e84538fe97859cd14f747b2405c8fac24c60d7cab94270f8924b",
       "updated": false
     },
@@ -17478,7 +17478,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "f155c91bc57e55a3419867f79c5ad546db78da141dd6487a7c4bad27c7b3c539",
       "updated": false
     },
@@ -18699,7 +18699,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5e941e46277948af2625393780e2b9204ecbd20757f47e0d8f899154f34ccd61",
       "updated": false
     },
@@ -19588,7 +19588,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "e6e71df97dde91b3fdbf019096213856b4100e2e95493e507a7bdab20a212ae1",
       "updated": false
     },
@@ -21582,7 +21582,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "7aded61990a82eacb057f8c6e50e85e9b1ebfa2aed78a74fefd2a89aac93079d",
       "updated": false
     },
@@ -21800,7 +21800,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "637e4c992f79aaf5e9736c2ae54503515db94dc1fdfd9637565b0b05651f7ed6",
       "updated": false
     },
@@ -24983,7 +24983,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5a1974247c1827817f00d7c5849300fa2dd218cda15602835724ff75c7b3b57f",
       "updated": false
     },
@@ -25110,7 +25110,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "1464ea2ae2a067e31add9750f617bff99b06175e57046e2d4b849fe5d6b25db3",
       "updated": false
     },
@@ -25963,7 +25963,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "1a84e876b029975f1878a49192503be6bd68ccf6dc70e195d5fa84cca096069c",
       "updated": false
     },
@@ -26820,7 +26820,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "140ab4b2f9c6147fa521a0d350f87993728b3aac0063e52ce89fe1ba47ded088",
       "updated": false
     },
@@ -28283,7 +28283,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "72a162139631812ae1a0d4a176ce0b24b95db98deef2f86626439f65d595cc3c",
       "updated": false
     },
@@ -28455,7 +28455,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "cc1e7a29bbbb7d5c99260124a0dff4e990d643df4232e42a1f64a6342f511c80",
       "updated": false
     },
@@ -28585,7 +28585,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "aef80338535a8122b6f0745da32ed37ab0ad63d5ab6f45d4f956eb20bc15b97e",
       "updated": false
     },
@@ -29993,7 +29993,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "384043609e2af3dca8709b74f8a0e98bc460cc59cc5e9057b9336c583f18001a",
       "updated": false
     },
@@ -31429,7 +31429,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "15dcf3759698ecc1c2d37357c671444c11c17d067d410dbfbdfaa87de537bb5b",
       "updated": false
     },
@@ -32579,7 +32579,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "02171ca922ff5c74fcdc941661838a25c49aac8c17e0b7d2333e75ae19a5a1a8",
       "updated": false
     },
@@ -34291,7 +34291,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d093a96e7a312f41c817632afe917a756c0d032022fe811ba2c6308c4bd3f097",
       "updated": false
     },
@@ -34664,7 +34664,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "33e8e0b38c07ca5c6d805106ff92e06a818d1dcf200934568817160954af4090",
       "updated": false
     },
@@ -35782,7 +35782,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "7e56b184fe8fd6ef2d9bee6b8624987b170f2387749a8c9d2e936d06b45ef829",
       "updated": false
     },
@@ -37756,7 +37756,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "97e2bbd3c4f94ac08d765043c076546f529c04c115d8ece8a73da4ac124e1af6",
       "updated": false
     },
@@ -37891,7 +37891,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "6b3670e612e7de0d85c617e9cb6e304a6cf6c77eb121d557155c014814c9dad2",
       "updated": false
     },
@@ -38055,7 +38055,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c8a81860bc77422536dd2114588a294a7367bf79897e2174a10fd1be544fab23",
       "updated": false
     },
@@ -38196,7 +38196,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "de2775fe40a325acb4f279f52686316d3a3a0b76b40488fd67080b5717847307",
       "updated": false
     },
@@ -38303,7 +38303,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "624900eb1f1ec2c3f018b81ab4b09eb5b5cf027e6855ae9cec27cbb633ee8c1c",
       "updated": false
     },
@@ -39175,7 +39175,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "2af9c91f9b093f020f7b8d4feec72d122a7b5acfd34996a07fad84cd831a1d07",
       "updated": false
     },
@@ -40520,7 +40520,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "7d030f0715dc6275a32fe4de1265656396c2e2f56d21bf42fe114d48ef8ea8e5",
       "updated": false
     },
@@ -42417,7 +42417,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "870ae72d016d7db5cc7f0bca6fba67da62804c2701e8b988b81a7e3694631f11",
       "updated": false
     },
@@ -42547,7 +42547,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "6e39e39ab5a7054269b21e48e72426d4fedc51e2aa7982ad1cc2baa5e391a899",
       "updated": false
     },
@@ -43839,7 +43839,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c20b3847610e4d5e9ba6e2ee53d593f06527d650130b7b064ddffe955a452544",
       "updated": false
     },
@@ -44048,7 +44048,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "9a00ff969471ffb0994a69763fe45c85f93ede98e852e50bbb001a87f0ce0c1d",
       "updated": false
     },
@@ -44162,7 +44162,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "ec48db08e02a3c511653a4d99445ea49b3b14564a69d7da7a2045d28d91735e7",
       "updated": false
     },
@@ -46693,7 +46693,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5bcc84799af30104d14320e7fd2af42bff6096e8979310364a7587a735fd4a17",
       "updated": false
     },
@@ -46831,7 +46831,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "fec7f6f6ed5f0d43c3120c71f521dbdae0f7ccfb2fa7d674562c4611829950bc",
       "updated": false
     },
@@ -48550,7 +48550,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "aaf82f842597f7e0a310016b17aa28a16aa296270c14d0662ec80b5c05c67e7c",
       "updated": false
     },
@@ -48631,7 +48631,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "543e57869e4bdd1a5b90c4ca02928fc7564085460f455cb401c34ad6ad7d2b1f",
       "updated": false
     },
@@ -49611,7 +49611,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "3969dc591770c4daefc22a3362ff18884daa10312b44842bf2f902fe84b807b7",
       "updated": false
     },
@@ -49909,7 +49909,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "1870deca5a6d0a4a5fef462008feacd7561856241bd589c20bbe3544e4fa24d9",
       "updated": false
     },
@@ -50047,7 +50047,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "ea278b592d94429c84c74f2eca31d65b347c4f26f9c7fb348e4aebc90d9401d9",
       "updated": false
     },
@@ -51160,7 +51160,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "8148c736119cda13c448eecde6faeafca72a49fe146a753a8e0ad86fc043007a",
       "updated": false
     },
@@ -51368,7 +51368,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "6c939aac85ba0a906cbcb2332d02c2f25a48c53c17f722a00cb024962dd9ea45",
       "updated": false
     },
@@ -51463,7 +51463,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "492e85a615e286fbaaa0e8948f180eb3c2a19c577abad666c1ae31a583f7efc2",
       "updated": false
     },
@@ -52796,7 +52796,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "3df624b3a0a41db7e56dba89a27ec665579c5d667750f15c87e4c5f7d943f946",
       "updated": false
     },
@@ -54284,7 +54284,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "155db78d77696581580d08b557cdd2e0531fbafbf7eb6a1910c5dda90bb18b07",
       "updated": false
     },
@@ -54387,7 +54387,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "042fef7fa7f7e21fc1811a9287ea6f452535c9358509d3b84c12efb801d7d5cc",
       "updated": false
     },
@@ -54852,7 +54852,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "933875ebcff02bd2e82c6ed339aaa37944477ae3195beb566b00ae728c215e68",
       "updated": false
     },
@@ -56410,7 +56410,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "614da5bcca7934e105a9f37cfae2cf0e9920c06eb13cb32ae4a52ed4c0aa0f76",
       "updated": false
     },
@@ -58254,7 +58254,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "fd1ea8c4314a5d6a761f99eb58b785d878bbafffa7b30349cbaa8f52ea0f7f8d",
       "updated": false
     },
@@ -58963,7 +58963,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "31d9923268fac13f882bdf9197ebd92fdac91bf33fc31ca5b2bef8776493e02b",
       "updated": false
     },
@@ -59077,7 +59077,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "b0cae9712d83da647f838665d0b17e1add2b95f32d16ec76b90511ce24f8a62a",
       "updated": false
     },
@@ -59957,7 +59957,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "ff565669fdd551b640d35c59bc5939509216ec801ab56b7fd226945c9d9f7c39",
       "updated": false
     },
@@ -60053,7 +60053,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5f4983cae763e0990f58a6f3dd58189d2de285d9c1695a03a6549cfd675247cb",
       "updated": false
     },
@@ -60398,7 +60398,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "4fbab16606611eafd310ade7afd9e5ce0f275637b3ad663617de60dd9448a7f9",
       "updated": false
     },
@@ -60567,7 +60567,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "13fe3e0d7369f5fc4e24d26b83e0bea9bb0da16a33a6c690becd7587b2fb173d",
       "updated": false
     },
@@ -62454,7 +62454,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "bb1872bd492e1da1f67eb54b216edf89e1b1d0fcd6a811239a134d4e3a889146",
       "updated": false
     },
@@ -63832,7 +63832,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "359b3a74be58e6824df1f9c309cabfa10c7fb6288b404635e04317ba24afc0ce",
       "updated": false
     },
@@ -63979,7 +63979,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "f0db1deb41d31b6630e68e683e2a518bf0d0f9e378663bb98c54cb2f87ec0211",
       "updated": false
     },
@@ -64623,7 +64623,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c819e2174611a5b730f4a1fd1837bcfff54c2a6316aec9cd05e586c2710b4606",
       "updated": false
     },
@@ -64819,7 +64819,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "7c592b4dc9ae823aa375492c735e0d99374fcc6f0b7627cefdb73a08d437ddac",
       "updated": false
     },
@@ -65976,7 +65976,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "573ba660ab6dc22927a30912f58a9988b0d242aec2667fa3161460015dfe105d",
       "updated": false
     },
@@ -66269,7 +66269,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d0b63e6d4ab23187878c25d25c4d19bdb45c9b0b19ca80cd07ca9d741ad3e501",
       "updated": false
     },
@@ -68234,7 +68234,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "e72620de0dff44be501d66c0a10a0bad8be99eb03afbaf678b3a36adff8fe5d4",
       "updated": false
     },
@@ -68447,7 +68447,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "92f860cf9379ecfa94df6841722118ea1b76cc1568cb2893aa88bc1b661a6fb9",
       "updated": false
     },
@@ -69296,7 +69296,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5849416508bf3764f7adfbafcbef6e559ab505f52565268f8655abd4856ccd61",
       "updated": false
     },
@@ -70133,7 +70133,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "f8e74c91be33b58d0738f0eef3d3d4a4032d604ebbf16a4a4824fb4f323285ef",
       "updated": false
     },
@@ -71736,7 +71736,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "77d94c98689fc3f0ca8f8555a2ec05abf31a916bb395791e6b19dcf273e5e487",
       "updated": false
     },
@@ -73219,7 +73219,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "07ba8444409e5c4c12af61fd4f6cdd991be0713fae9eeeda0af9132b34413aee",
       "updated": false
     },
@@ -74858,7 +74858,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "8af8c936103aed739712f4dd0faddeb6348b288794f90b74724cf7732efed03b",
       "updated": false
     },
@@ -75773,7 +75773,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5b6d693e73770124b83047f6114acc74314e1c8d09884f09e4bb866c7168bbc4",
       "updated": false
     },
@@ -75887,7 +75887,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "680fa7c7c5c0c1daf650a1694547762713b3baa715d6c926e7007810eee30cde",
       "updated": false
     },
@@ -76442,7 +76442,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "183507a9a1577dcecfab572198ed1460cbcdc22883eb1f8153c636912770dd66",
       "updated": false
     },
@@ -77402,7 +77402,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "2a24a659c9ff47b5e799f02147af124d56f78bfaff59af413b16df32dadc5749",
       "updated": false
     },
@@ -77553,7 +77553,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "27018889d48d85d589d6faeeed7a52508f53c67f6d7253c17f461604bbdd909a",
       "updated": false
     },
@@ -77772,7 +77772,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "dcf971101b072523cfd7577cdb94a45d98e77ef95ebc74ab90ca18263fefe05c",
       "updated": false
     },
@@ -78745,7 +78745,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "5ed6c926f673da77677d8feb93c8ff0f712ed82b44eac28851188505e3f5366c",
       "updated": false
     },
@@ -78855,7 +78855,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "ce8d845ba95008152ba1c321b5dad01ab820cab0727f93eec85d0661853f58b0",
       "updated": false
     },
@@ -79046,7 +79046,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "78be21a7f277fd92e0f8adaab48881bea9752e988a0b65342eb819140fd5f0cb",
       "updated": false
     },
@@ -80007,7 +80007,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "51bf80d43b0cd953fdb63124749a97317fb5408a3d507094317eefddcff1db04",
       "updated": false
     },
@@ -83081,7 +83081,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "20765ba6723432439a9e0feb0796bb8d904a4cd2936c4aeb03f1209d598636fe",
       "updated": false
     },
@@ -83971,7 +83971,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "2fbc231df84830e8f50d956dd5950dcec834a637f529e134f5166c1f62231396",
       "updated": false
     },
@@ -85357,7 +85357,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d209ec968b997cefd8d30f4cdeffcac515b19153261d98727e1c0ce75ee2c3f2",
       "updated": false
     },
@@ -91312,7 +91312,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "3c361a491596521ba5c525446f59f747e9a7b0c0b65dc2071a3ae7006f8a44f2",
       "updated": false
     },
@@ -92819,7 +92819,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "e38ee4f1bc915a4c781e7dae16bdd013091e64af9b93c94c6aa62080456d3e2c",
       "updated": false
     },
@@ -94582,7 +94582,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "3b6341f528bd266fc3ae026c9735114e98f0f507ddbf3a11867a13c4652d7e1b",
       "updated": false
     },
@@ -96076,7 +96076,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "664189efc8b2b1608c8b2b62dc5a530fbf30837bb2fb394c9d3f5441bd89ff51",
       "updated": false
     },
@@ -97483,7 +97483,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c49dbd9372a905267fe8bbb832c3cadb3c9c24343da81b8ab2895339de953aac",
       "updated": false
     },
@@ -98902,7 +98902,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "35e9e0e1549c98415f68b417966e02c35f5ec753de9bb30b9cd5288a6aef7373",
       "updated": false
     },
@@ -99976,7 +99976,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "a2c0ed7284f60e54610eb62f6aa50f763c8ce8f81ff41b0d9f21f8b4fb1d2d20",
       "updated": false
     },
@@ -101652,7 +101652,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "e9b21b112c25b575bad16e7002ad9a3cf58614883b3d9cec2ffec87d2b1f6b5d",
       "updated": false
     },
@@ -103206,7 +103206,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "274b6ba9d845fd06d263eaaf548ab0356f6ed788c88fc7ee5bbf480b46175050",
       "updated": false
     },
@@ -104606,7 +104606,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "32d400b75c3b7ab09b49915a673e241d0ea070ce630034137ad07b82f3d2efa4",
       "updated": false
     },
@@ -105742,7 +105742,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "a502bdf8380c900a76e321b90cc9314ae3cf1242221cd59f868767fa052660e5",
       "updated": false
     },
@@ -105941,7 +105941,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "d063e9d0f2a53147dd8c6339ab0bb1cc530db6ed95af5880236da017d8381dd8",
       "updated": false
     },
@@ -107359,7 +107359,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "47c9bfcbf86dd68724805b7da2df16f3f6eb4c30a43e91df712c05001b3ca5af",
       "updated": false
     },
@@ -108776,7 +108776,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "b94ab51697490222b9ae34807188a71cf7dd04833ad434e069e726b9ae148185",
       "updated": false
     },
@@ -110233,7 +110233,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "cfb0497f34659ac07fe515ab1b049bd1107162d6c2799eedb225cc77034f4a5e",
       "updated": false
     },
@@ -111929,7 +111929,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "9c69fc69733ce67a3d914e0a079971b5348ae0028192507f496cfcdf67c276bf",
       "updated": false
     },
@@ -113673,7 +113673,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c98481acd086ad6c1468e7320e65cc2921ebe12daff57c08b89448ca699a4046",
       "updated": false
     },
@@ -113985,7 +113985,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "50c054a512d3bb4158543018153e8ae96f0d371d29c44519f3381f5a8cdd1eac",
       "updated": false
     },
@@ -115816,7 +115816,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "a7f9917860d5777581e447453786e7a27240937afb2abe867570a8e16126a6cb",
       "updated": false
     },
@@ -117395,7 +117395,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "8ea6a8d90717054e42047f30dff538af82246131c633c696d1ee6486c6f8da42",
       "updated": false
     },
@@ -117606,7 +117606,7 @@
       "content_error": null,
       "text_truncated": false,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "c083055352c846239501c092b07def145aa10965071aec8980b2f92a48f37bde",
       "updated": false
     },
@@ -119023,7 +119023,7 @@
       "content_error": null,
       "text_truncated": true,
       "first_seen_at": "2026-12-17T23:10:47Z",
-      "last_seen_at": "2026-12-21T22:05:27Z",
+      "last_seen_at": "2026-12-22T20:26:32Z",
       "record_sha256": "24cc63f5d19a916fa3603c6591bb310ebefef1f89836654b43e6d1631d335f58",
       "updated": false
     }
