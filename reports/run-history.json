@@ -82,5 +82,17 @@
     "full_text_documents": 120,
     "corpus_sha256": "581eb3a861d953b60bd483597e50ca9ffdb061baabdbadf7c6b000b5f3a4218b",
     "warning_count": 0
+  },
+  {
+    "run_id": "20261224T195932Z-be97d77b",
+    "started_at": "2026-12-24T19:59:32Z",
+    "completed_at": "2026-12-24T20:01:04Z",
+    "status": "success",
+    "document_count": 120,
+    "new_documents": 0,
+    "changed_documents": 0,
+    "full_text_documents": 120,
+    "corpus_sha256": "2082c66240b97ee8eb179c31b9a72c7c2fcda4985ae880eff13de7f92dfc3f49",
+    "warning_count": 0
   }
 ]
